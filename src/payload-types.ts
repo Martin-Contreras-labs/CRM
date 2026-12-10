@@ -944,6 +944,16 @@ export interface FormSubmission {
         id?: string | null;
       }[]
     | null;
+  page?: string | null;
+  locale?: ('es' | 'en' | 'pt') | null;
+  referrer?: string | null;
+  utm?: {
+    source?: string | null;
+    medium?: string | null;
+    campaign?: string | null;
+    term?: string | null;
+    content?: string | null;
+  };
   updatedAt: string;
   createdAt: string;
 }
@@ -1794,6 +1804,18 @@ export interface FormSubmissionsSelect<T extends boolean = true> {
         field?: T;
         value?: T;
         id?: T;
+      };
+  page?: T;
+  locale?: T;
+  referrer?: T;
+  utm?:
+    | T
+    | {
+        source?: T;
+        medium?: T;
+        campaign?: T;
+        term?: T;
+        content?: T;
       };
   updatedAt?: T;
   createdAt?: T;

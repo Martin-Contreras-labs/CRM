@@ -12,9 +12,10 @@ import { beforeSyncWithSearch } from '@/search/beforeSync'
 
 import { Page, Post } from '@/payload-types'
 import { getServerSideURL } from '@/utilities/getURL'
+import { exportCsvEndpoint, trackingFields, validateSubmissionHook } from '@/forms/submissions'
 
 const generateTitle: GenerateTitle<Post | Page> = ({ doc }) => {
-  return doc?.title ? `${doc.title} | Payload Website Template` : 'Payload Website Template'
+  return doc?.title ? `${doc.title} | INQSOL` : 'INQSOL'
 }
 
 const generateURL: GenerateURL<Post | Page> = ({ doc }) => {
@@ -58,7 +59,20 @@ export const plugins: Plugin[] = [
     fields: {
       payment: false,
     },
+    formSubmissionOverrides: {
+      labels: { singular: 'Envío de formulario', plural: 'Envíos de formularios' },
+      admin: {
+        group: 'Formularios',
+        defaultColumns: ['form', 'page', 'locale', 'createdAt'],
+        components: { beforeListTable: ['@/forms/ExportButton#ExportButton'] },
+      },
+      fields: ({ defaultFields }) => [...defaultFields, ...trackingFields],
+      hooks: { beforeValidate: [validateSubmissionHook] },
+      endpoints: [exportCsvEndpoint],
+    },
     formOverrides: {
+      labels: { singular: 'Formulario', plural: 'Formularios' },
+      admin: { group: 'Formularios' },
       fields: ({ defaultFields }) => {
         return defaultFields.map((field) => {
           if ('name' in field && field.name === 'confirmationMessage') {

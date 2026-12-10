@@ -5,11 +5,32 @@ import { useRouter } from 'next/navigation'
 import React, { useCallback, useState } from 'react'
 import { useForm, FormProvider } from 'react-hook-form'
 import RichText from '@/components/RichText'
-import { Button } from '@/components/ui/button'
 import type { DefaultTypedEditorState } from '@payloadcms/richtext-lexical'
 
 import { fields } from './fields'
 import { getClientSideURL } from '@/utilities/getURL'
+
+const UI = {
+  es: { sending: 'Enviando…', failed: 'No se pudo enviar. Intenta de nuevo.', fix: 'Revisa los campos marcados.' },
+  en: { sending: 'Sending…', failed: 'Could not send. Please try again.', fix: 'Please check the highlighted fields.' },
+  pt: { sending: 'Enviando…', failed: 'Não foi possível enviar. Tente novamente.', fix: 'Verifique os campos marcados.' },
+} as const
+
+const pageLocale = (): keyof typeof UI => {
+  const l = typeof document !== 'undefined' ? document.documentElement.lang : 'es'
+  return l === 'en' || l === 'pt' ? l : 'es'
+}
+
+/** Where the visitor came from: page, language, referrer and utm_* from the URL. */
+export const collectTracking = (loc: Pick<Location, 'pathname' | 'search'>, referrer: string, locale: string) => {
+  const params = new URLSearchParams(loc.search)
+  const utm: Record<string, string> = {}
+  for (const k of ['source', 'medium', 'campaign', 'term', 'content']) {
+    const v = params.get(`utm_${k}`)
+    if (v) utm[k] = v
+  }
+  return { page: loc.pathname, locale, referrer: referrer || undefined, utm }
+}
 
 export type FormBlockType = {
   blockName?: string
@@ -43,7 +64,7 @@ export const FormBlock: React.FC<
 
   const [isLoading, setIsLoading] = useState(false)
   const [hasSubmitted, setHasSubmitted] = useState<boolean>()
-  const [error, setError] = useState<{ message: string; status?: string } | undefined>()
+  const [error, setError] = useState<{ message: string } | undefined>()
   const router = useRouter()
 
   const onSubmit = useCallback(
@@ -67,6 +88,7 @@ export const FormBlock: React.FC<
             body: JSON.stringify({
               form: formID,
               submissionData: dataToSend,
+              ...collectTracking(window.location, document.referrer, pageLocale()),
             }),
             headers: {
               'Content-Type': 'application/json',
@@ -81,9 +103,11 @@ export const FormBlock: React.FC<
           if (req.status >= 400) {
             setIsLoading(false)
 
+            const fieldErrors: { message?: string }[] = res.errors?.[0]?.data?.errors ?? []
             setError({
-              message: res.errors?.[0]?.message || 'Internal Server Error',
-              status: res.status,
+              message: fieldErrors.length
+                ? fieldErrors.map((e) => e.message).join(' ')
+                : UI[pageLocale()].failed,
             })
 
             return
@@ -102,9 +126,7 @@ export const FormBlock: React.FC<
         } catch (err) {
           console.warn(err)
           setIsLoading(false)
-          setError({
-            message: 'Something went wrong.',
-          })
+          setError({ message: UI[pageLocale()].failed })
         }
       }
 
@@ -114,17 +136,17 @@ export const FormBlock: React.FC<
   )
 
   return (
-    <div className="container lg:max-w-[48rem]">
+    <div className="w-full">
       {enableIntro && introContent && !hasSubmitted && (
         <RichText className="mb-8 lg:mb-12" data={introContent} enableGutter={false} />
       )}
-      <div className="p-4 lg:p-6 border border-border rounded-[0.8rem]">
+      <div className="rounded-lg border border-gray-200 bg-white p-5 text-inq-ink shadow-sm lg:p-7">
         <FormProvider {...formMethods}>
           {!isLoading && hasSubmitted && confirmationType === 'message' && (
             <RichText data={confirmationMessage} />
           )}
-          {isLoading && !hasSubmitted && <p>Loading, please wait...</p>}
-          {error && <div>{`${error.status || '500'}: ${error.message || ''}`}</div>}
+          {isLoading && !hasSubmitted && <p>{UI[pageLocale()].sending}</p>}
+          {error && <p role="alert" className="mb-4 rounded bg-red-50 p-3 text-sm text-red-700">{error.message}</p>}
           {!hasSubmitted && (
             <form id={formID} onSubmit={handleSubmit(onSubmit)}>
               <div className="mb-4 last:mb-0">
@@ -151,9 +173,9 @@ export const FormBlock: React.FC<
                   })}
               </div>
 
-              <Button form={formID} type="submit" variant="default">
+              <button className="inq-btn inq-btn--primary" disabled={isLoading} form={formID} type="submit">
                 {submitButtonLabel}
-              </Button>
+              </button>
             </form>
           )}
         </FormProvider>
