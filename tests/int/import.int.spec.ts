@@ -183,3 +183,25 @@ describe('page plan', () => {
     expect(rewriteHref('https://adamchile.com', map)).toBe('https://adamchile.com')
   })
 })
+
+describe('blog import helpers', () => {
+  it('turns HubSpot post slugs into clean URLs', async () => {
+    const { cleanPostSlug } = await import('../../migration/import/blog')
+    expect(cleanPostSlug('es-cl/blog/descubre-adam-tu-solución-integral')).toBe('descubre-adam-tu-solucion-integral')
+    expect(cleanPostSlug('es-cl/blog/con-kárdex-digital-de-adam-🧰🛠️👷')).toBe('con-kardex-digital-de-adam')
+  })
+  it('keeps images from HubL modules and drops other HubL', async () => {
+    const { cleanPostBody } = await import('../../migration/import/blog')
+    const html = cleanPostBody(
+      '<p>Hola</p><!--more-->{% module_block module "m1" path="@hubspot/linked_image" img={"src": "https://x/a.png", "alt": "A"} %}{% module_attribute "x" %}1{% end_module_attribute %}{% end_module_block %}{% form "f" %}',
+    )
+    expect(html).toBe('<p>Hola</p>')
+    expect(cleanPostBody('{% module_block m %}<img src="https://x/a.png" alt="A">{% end_module_block %}')).toBe(
+      '<p><img src="https://x/a.png" alt="A"></p>',
+    )
+  })
+  it('redirects both encoded and plain old URLs', async () => {
+    const { oldPaths } = await import('../../migration/import/blog')
+    expect(oldPaths('es-cl/blog/creció')).toEqual(['/es-cl/blog/creció', '/es-cl/blog/creci%C3%B3'])
+  })
+})

@@ -20,7 +20,8 @@
     "test": "pnpm run test:int && pnpm run test:e2e",
     "test:e2e": "cross-env NODE_OPTIONS=\"--no-deprecation --import=tsx/esm\" playwright test --config=playwright.config.ts",
     "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts",
-    "import:hubspot": "node --no-deprecation --env-file-if-exists=.env --import tsx migration/import/run.ts"
+    "import:hubspot": "node --no-deprecation --env-file-if-exists=.env --import tsx migration/import/run.ts",
+    "import:blog": "node --no-deprecation --env-file-if-exists=.env --import tsx migration/import/blog.ts"
   },
   "dependencies": {
     "@fontsource/lato": "^5.3.1",

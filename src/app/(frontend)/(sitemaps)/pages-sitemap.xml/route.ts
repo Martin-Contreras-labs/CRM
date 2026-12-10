@@ -3,6 +3,8 @@ import { getPayload } from 'payload'
 import config from '@payload-config'
 import { unstable_cache } from 'next/cache'
 
+import { LOCALES, pathFor } from '@/utilities/locale'
+
 const getPagesSitemap = unstable_cache(
   async () => {
     const payload = await getPayload({ config })
@@ -23,8 +25,10 @@ const getPagesSitemap = unstable_cache(
           equals: 'published',
         },
       },
+      locale: 'all',
       select: {
         slug: true,
+        title: true,
         updatedAt: true,
       },
     })
@@ -33,25 +37,21 @@ const getPagesSitemap = unstable_cache(
 
     const defaultSitemap = [
       {
-        loc: `${SITE_URL}/search`,
-        lastmod: dateFallback,
-      },
-      {
-        loc: `${SITE_URL}/posts`,
+        loc: `${SITE_URL}/blog`,
         lastmod: dateFallback,
       },
     ]
 
+    // one entry per language that has a translation (a page exists in a language only with a title)
     const sitemap = results.docs
-      ? results.docs
-          .filter((page) => Boolean(page?.slug))
-          .map((page) => {
-            return {
-              loc: page?.slug === 'home' ? `${SITE_URL}/` : `${SITE_URL}/${page?.slug}`,
-              lastmod: page.updatedAt || dateFallback,
-            }
-          })
-      : []
+      .filter((page) => Boolean(page?.slug))
+      .flatMap((page) => {
+        const titles = (page.title ?? {}) as unknown as Record<string, string | null>
+        return LOCALES.filter((l) => titles[l]).map((l) => ({
+          loc: `${SITE_URL}${pathFor(page.slug, l)}`,
+          lastmod: page.updatedAt || dateFallback,
+        }))
+      })
 
     return [...defaultSitemap, ...sitemap]
   },

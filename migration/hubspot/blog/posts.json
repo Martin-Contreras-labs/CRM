@@ -1,0 +1,68 @@
+{
+ "note": "Published posts of blog 'Artículos INQSOL' (LIST_BLOG_POSTS, 2026-12-10). Bodies are fetched by migration/import/blog.ts from the HubSpot API.",
+ "posts": [
+  {
+   "id": 216607487834,
+   "title": "El negocio del arriendo de maquinaria creció, y eso puede ser un problema.",
+   "slug": "es-cl/blog/el-negocio-del-arriendo-de-maquinaria-creció-y-eso-puede-ser-un-problema",
+   "author": "Fernanda Zúñiga",
+   "metaDescription": "Descubre cómo hacen los profesionales del alquiler de equipos para que el crecimiento del negocio no les genere problemas de control, de facturación ni logísticos"
+  },
+  {
+   "id": 210646322217,
+   "title": "Cómo generar menos pérdidas en el arriendo de moldajes y ajustarse al presupuesto de forma sencilla",
+   "slug": "es-cl/blog/como-generar-menos-perdidas-en-el-arriendo-de-moldajes",
+   "author": "Christopher",
+   "metaDescription": "Control del gasto real vs el presupuesto en contrato de moldajes o encofrados para evitar pérdidas innecesarias en proyectos de construcción. Sistema ADAM"
+  },
+  {
+   "id": 210411335331,
+   "title": "Un problema que parece normal",
+   "slug": "es-cl/blog/un-problema-que-parece-normal",
+   "author": "Fernanda Zúñiga",
+   "metaDescription": "control y gestión de activo en alquiler para la construcción, obras civiles o minería."
+  },
+  {
+   "id": 188862221206,
+   "title": "3 problemas de control y gestión en los negocios de alquiler que afectan su rentabilidad",
+   "slug": "es-cl/blog/3-problemas-de-control-y-gestión-en-los-negocios-de-alquiler-que-afectan-su-rentabilidad",
+   "author": "Christopher",
+   "metaDescription": "Cómo mejorar la gestión de un negocio de arriendo con un sistema en lugar de planillas: visibilidad de inventarios, control operativo y facturación más rápida."
+  },
+  {
+   "id": 183818232219,
+   "title": "4 preguntas con las que puedes determinan si tu bodega está bien administrada y cómo llegar al siguiente nivel con Kárdex Digital de ADAM - 🧰🛠️👷",
+   "slug": "es-cl/blog/4-preguntas-con-las-que-puedes-determinan-si-tu-bodega-está-bien-administrada-y-cómo-llegar-al-siguiente-nivel-con-kárdex-digital-de-adam-🧰🛠️👷",
+   "author": "Equipo INQSOL",
+   "metaDescription": "cómo llevar una bodega o pañol de obras al siguiente nivel realizando una pequeña transformación digital."
+  },
+  {
+   "id": 165436018752,
+   "title": "Construcción: Beneficios al usar Adam por Cargo",
+   "slug": "es-cl/blog/beneficios-al-usar-adam-por-cargo",
+   "author": "Christopher",
+   "metaDescription": "Artículo que describe por qué es mejor utilizar un sistema en vez de planillas de cálculo para controlar equipos alquilados en proyectos de construcción"
+  },
+  {
+   "id": 161455419971,
+   "title": "¡Asegurar la Rentabilidad de los Proyectos de Construcción controlando las tareas que se asumen bien llevadas!",
+   "slug": "es-cl/blog/asegurar-la-rentabilidad-de-los-proyectos-de-construcción-controlando-las-tareas-que-se-asumen-bien-llevadas",
+   "author": "Equipo INQSOL",
+   "metaDescription": "Rentabilidad proyectos construcción control costos"
+  },
+  {
+   "id": 161387318621,
+   "title": "¡Descubre ADAM: tu solución integral para el control de costos en la construcción!",
+   "slug": "es-cl/blog/descubre-adam-tu-solución-integral-para-el-control-de-costos-en-la-construcción",
+   "author": "Equipo INQSOL",
+   "metaDescription": "Bodega obra construcción"
+  },
+  {
+   "id": 161386120264,
+   "title": "¡Optimiza tu negocio de arriendos con MADA!",
+   "slug": "es-cl/blog/optimiza-tu-negocio-de-arriendo-con-mada",
+   "author": "Equipo INQSOL",
+   "metaDescription": "Gestión y control de Activos para Arriendo"
+  }
+ ]
+}
