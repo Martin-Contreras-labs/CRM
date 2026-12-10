@@ -9,7 +9,7 @@ import {
 import { FormBlock } from '../Form/config'
 import { alignField, hrefField, imageField } from '../shared/fields'
 
-const richEditor = lexicalEditor({
+export const richEditor = lexicalEditor({
   features: ({ rootFeatures }) => [
     ...rootFeatures,
     HeadingFeature({ enabledHeadingSizes: ['h1', 'h2', 'h3', 'h4'] }),

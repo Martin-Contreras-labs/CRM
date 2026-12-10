@@ -6,7 +6,7 @@ export const Width: React.FC<{
   width?: number | string
 }> = ({ children, className, width }) => {
   return (
-    <div className={className} style={{ maxWidth: width ? `${width}%` : undefined }}>
+    <div className={['mb-5', className].filter(Boolean).join(' ')} style={{ flexBasis: width ? `calc(${width}% - 0.75rem)` : '100%', flexGrow: 1, minWidth: '12rem' }}>
       {children}
     </div>
   )

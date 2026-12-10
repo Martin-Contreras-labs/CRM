@@ -1,0 +1,40 @@
+{
+ "note": "HubSpot forms of type HUBSPOT used on pages (FORMS op, 2026-12-10). Field definitions are not exposed by the connector; the importer recreates them with a standard contact field set.",
+ "forms": [
+  {
+   "guid": "91177f4a-db21-4196-be32-4dccf36bea6f",
+   "name": "Inqsol ADAM formulario Landing Page",
+   "lang": "es"
+  },
+  {
+   "guid": "438b9669-8b91-4387-b0b3-4fa16069482f",
+   "name": "KardexEpp-Form",
+   "lang": "es"
+  },
+  {
+   "guid": "4763763a-dbf5-4003-840b-d86563b771c7",
+   "name": "NOTAVAL Formulario",
+   "lang": "es"
+  },
+  {
+   "guid": "d6096781-3c27-4845-8c63-e063a462e298",
+   "name": "MADA Articulo",
+   "lang": "es"
+  },
+  {
+   "guid": "6ca2a103-aa0c-4a86-b1a6-3312b1dc8baf",
+   "name": "Home Inqsol (ingles) formulario",
+   "lang": "en"
+  },
+  {
+   "guid": "85343d18-36ba-4569-a23d-18ac254ce9fc",
+   "name": "Kardex (Ingles)",
+   "lang": "en"
+  },
+  {
+   "guid": "fa2adb58-7bfb-4fe1-9ab4-3c0157914a1d",
+   "name": "Contacto (Ingles)",
+   "lang": "en"
+  }
+ ]
+}
