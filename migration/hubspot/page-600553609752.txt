@@ -1,0 +1,88 @@
+## [0.0.0] header (widget_1761339461600)
+- value: ADAM Kárdex — PPE and Tool Management Software for Critical Industries | Digital Tool Crib Control
+## [1.1.0] title-content (dnd_area-dnd_partial-3-module-2)
+- href: #ac-form
+- text: Learn More
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2 style="font-size: 30px;"><em>A centralized, fully traceable system for issuing, tracking, and managing tools and Personal Protective Equipment (PPE) in&nbsp; critical industries</em></h2>
+- subtitle: ADAM Kárdex
+## [1.1.0] spacer (dnd_area-dnd_partial-3-module-3)
+## [1.1.0] image (dnd_area-dnd_partial-3-module-5)
+- alt: Entrega de herramientas sin papel
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/Entrega%20de%20herramientas%20sin%20papel.png
+## [2.2.0] rich_text (widget_1761591412283)
+- html: <h2 style="text-align: center;">With Kárdex, you can see at a glance</h2> <p>&nbsp;</p> <p>&nbsp;</p> <ul style="font-size: 20px;"> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><em><span style="background-color: #ffff04;">Who has</span> each tool and item of Personal Protective Equipment (PPE)</em></span></p> </li> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><em><span style="background-color: #ffff04;">How long </span>they have had it and<span style="background-color: #ffff04;"> who authorized it </span>- Complete traceability</em></span></p> </li> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><em><span style="background-color: #ffff04;">Digitally signed PDF record </span>for every tool handover and/or PPE issuance</em></span></p> </li> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><em><span style="color: #999999; background-color: #ffff04;">Individual employee record of all assigned assets</span>, including tools in their care and a complete PPE issuance history</em></span></p> </li> </ul> <p style="text-align: center;">&nbsp;</p> <p style="text-align: center;">&nbsp;</p> <h2 style="text-align: center; line-height: 1.5;"><em>"As a safety professional, you can use Kárdex on your phone to authorize PPE reservations for storero
+## [3.3.0] video (widget_1762555089385)
+- author_name: INQSOL SpA - Innovación que Soluciona
+- html: <iframe width="113" height="200" src="https://www.youtube.com/embed/tIip2OsXNRk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="KARDEX EPP DE ADAM - inqsol.cl"></iframe>
+- title: KARDEX EPP DE ADAM - inqsol.cl
+- oembed_url: https://www.youtube.com/shorts/tIip2OsXNRk
+## [4.4.0] image (widget_1761591961314)
+- alt: Nota amarilla sobre control de herramientas
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/Nota%20amarilla%20sobre%20control%20de%20herramientas.png
+## [5.5.0] rich_text (widget_1761339920826)
+- html: <h3 style="font-size: 24px;"><span style="background-color: #ffff04; color: #999999;"><strong><span style="background-color: #ffff04;">🛠️ The Origin:</span></strong></span></h3> <h3 style="font-size: 24px;"><span style="background-color: #ffff04; color: #999999;"><strong><span style="background-color: #ffff04;"> A Common Challenge in Heavy Industry</span></strong></span></h3> <p><span style="color: #999999;">If you manage a <strong>maintenance workshop at a mine site</strong>, a <strong>warehouse at a fish-processing plant or an agricultural equipment storeroom</strong>&nbsp;or a <strong>tool crib at a major industrial facility</strong>, you know the challenge: <span style="background-color: #ffff04;"><span style="font-weight: bold;">informal asset tracking leads to ongoing losses</span>.</span></span></p> <p>&nbsp;</p> <p><span style="color: #999999;">Historically, managing tools (often company-owned and expensive) and issuing Personal Protective Equipment (PPE) has relied on <strong>scattered Excel spreadsheets</strong>, <strong>cumbersome paperwork</strong> and <strong>informal trust</strong>. This operational disorder creates three major problems:</span></p> <p>&nbsp;</p> <ol style="line-height: 2.5;"> <li aria-level="1"><span style="color: #999999;"><span style="background-color: #ffff04;"><strong>Asset Losses:</strong></span> Without traceability, it is impossible to know who has an impact wrench or calibration equipment. Tools simply "disappear," driving up replacement
+## [5.5.0] header (widget_1761848061053)
+- value: ADAM Kárdex: The Ultimate Tool and PPE Tracking Solution for Critical Industries
+## [6.6.0] header (widget_1761847282454)
+- value: 💡 Key Benefits: Savings, Control, and Safety
+## [6.6.0] rich_text (widget_1761847384131)
+- html: <h3 style="text-align: center; font-size: 30px;">Implementing ADAM Kárdex in your tool crib or warehouse directly improves profitability and workplace safety</h3> <p>&nbsp;</p> <h4><span style="color: #999999;">Benefits of Implementing Kárdex Across Industries:</span></h4> <ul> <li style="line-height: 2;"> <h5><span style="color: #999999;"><strong>Immediate Cost Savings</strong></span></h5> <span style="color: #999999;"><span style="background-color: #ffff04; font-weight: bold;">Fewer Losses from Misplaced Tools</span> -&gt; Assigning responsibility through digital signatures significantly reduces tool losses. Fewer replacements mean lower costs. Each worker has a personal Kárdex record of equipment, tools, and PPE received during the job. Client companies have demonstrated</span></li> </ul> <p>&nbsp;</p> <ul> <li style="line-height: 2;"> <h5><span style="color: #999999;"><strong>Documented Safety</strong></span></h5> <span style="color: #999999;"><span style="background-color: #ffff04; font-weight: bold;">Zero Legal Risk</span> -&gt; Every PPE issuance is backed by a unique, auditable digital receipt (PDF), protecting the company during inspections and legal proceedings. These documents are stored in the cloud and can be downloaded in case of an incident or inspection to demonstrate proper recordkeeping for every PPE item issued to employees.&nbsp;&nbsp;</span></li> </ul> <p>&nbsp;</p> <ul> <li style="line-height: 2;"> <h5><span style="color: #999999;"><strong>Operational Op
+## [7.7.0] header (widget_1761839011259)
+- value: Trusted by Leading Companies
+## [7.7.0] logo_grid (widget_1761848481471)
+- alt: bravo_izquierdo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/bravo_izquierdo.png
+- alt: boetsch
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/boetsch.png
+- alt: lo campino
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/lo%20campino.jpeg
+- alt: PugaMujica
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/PugaMujica.png
+- alt: inarco
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/inarco.jpg
+- alt: imagina
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/imagina.jpg
+- alt: terrafirme
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/terrafirme.jpeg
+- alt: icafal
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/icafal.png
+- alt: echeverria_izquierdo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/echeverria_izquierdo.png
+- alt: copahue
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/copahue.png
+- alt: cosud
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/cosud.png
+- alt: democorp
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/democorp.png
+## [8.8.0] our-partners (dnd_area-module-5)
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_aws
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_aws.png
+- href: https://www.hubspot.com/
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_cchc
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_cchc.png
+- href: https://www.hubspot.com/
+## [9.9.0] form (widget_1761594408058)
+- form_title: Request More Information or Schedule a Demo
+- message: Thanks for submitting the form.
+- form_id: 85343d18-36ba-4569-a23d-18ac254ce9fc
+- message: <p><strong><span>Thank You for Reaching Out!</span></strong></p> <p><span>We've received your request. Our team will contact you shortly to discuss how INQSOL can help your business.</span></p>
+## [10.10.0] title-content (dnd_area-module-10)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2><span style="color: #ffffff;">Key Figures</span></h2>
+## [10.10.0] counter (dnd_area-module-11)
+- counter_text: Shorter lines for tool checkout: save up to 30 minutes per employee per day
+- alt: Clock Icon
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/clock-white.svg
+- counter_text: Over 1,500 workers use Kárdex every day to check out PPE or tools
+- alt: Clock Icon
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/users.svg
+- counter_text: More than 450 projects have managed PPE and tools with Kárdex
+- alt: Clock Icon
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/presentation-chart-white.svg

@@ -1,0 +1,371 @@
+## [0.0.0] banner-layouts (dnd_area-module-2)
+- current_page: Recursos
+- parent_name: Inicio
+- href: https://www.hubspot.com/
+- content: <p style="font-size: 30px; line-height: 1.25;"><span style="color: #eeeeee; font-family: Tahoma, Arial, Helvetica, sans-serif;">Capacitaciones, <br>Tutoriales y más</span></p>
+- subtitle: Recursos disponibles
+- text: Discover More
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-one.png
+- alt: Girl with books
+## [1.1.0] title-content (dnd_area-module-12)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2>Tutoriales, Webinars y Otros</h2> <p>En <strong>Inqsol </strong>hemos desarrollado y reunido diversas cápsulas en video y documentos, tanto para quienes quieran conocer más sobre la gestión de bodegas y el funcionamiento de nuestras plataformas ADAM y MADA, como para los usuarios actuales que necesitan un refuerzo en algún tema.</p>
+- subtitle: Queremos ayudarte...
+## [1.1.0] listing-layouts (dnd_area-module-13)
+- href: /es-cl/webinar_adam#kardex
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Uso y beneficios de la App Kárdex del Sistema ADAM: reservas de equipos o herramientas desde terreno y entregas más ágiles</span>.</p>
+- name: Clock
+- text: 46 min
+- alt: kardex
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/kardex.jpg
+- subtitle: 4 months ago
+- tag: Lanzamiento
+- title: App Adam_Kardex
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_1
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Creación de Guías de despacho, realización de&nbsp;</span><span>Movimientos, revisión de Inventarios y </span><span>Devoluciones a proveedores</span>.</p>
+- name: Clock
+- text: 35 min
+- alt: Webinar ADAM 1-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM1-5.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 1 de 5
+- title: Guías de despacho y movimientos
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_2
+- text: Ver Webinar
+- name: Calendar
+- description: <div data-id="89d4928" data-element_type="column"> <div> <div data-id="993f861" data-element_type="widget" data-widget_type="text-editor.default"> <div> <p><span>Generación y revisión de Estados de Pago de proveedores.<br><br></span><span></span></p> </div> </div> </div> </div>
+- name: Clock
+- text: 39 minutos
+- alt: Webinar ADAM 2-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM2-5.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 2 de 5
+- title: Estados de Pago de Proveedores
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_3
+- text: Ver Webinar
+- name: Calendar
+- description: <section data-id="98f0414" data-element_type="section"> <div> <div data-id="107f284" data-element_type="column"> <div> <div data-id="fe71db6" data-element_type="widget" data-widget_type="text-editor.default"> <div> <p><span>Revisión de Menú Kárdex para el correcto control de cargos de herramientas a trabajadores al interior de la obra.</span></p> </div> </div> </div> </div> </div> </section>
+- name: Clock
+- text: 46 minutos
+- alt: Webinar ADAM 3-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM3-5.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 3 de 5
+- title: Cargos de Herramientas
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_4
+- text: Ver Webinar
+- name: Calendar
+- description: <div data-id="e4814f9" data-element_type="column"> <div> <div data-id="b2c9eeb" data-element_type="widget" data-widget_type="text-editor.default"> <div> <p><span>Generación y control de presupuestos por proveedor.&nbsp; Control de presupuestos y comparación con realidad en obra.</span></p> </div> </div> </div> </div>
+- name: Clock
+- text: 45 minutos
+- alt: Webinar ADAM 4-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM4-5.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 4 de 5
+- title: Presupuestos por Proveedor
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_5
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Ingreso de factura proveedores. Revisión, análisis y aplicación de reportes, gráficos y Reporte Ejecutivo</span>.</p>
+- name: Clock
+- text: 45 minutos
+- alt: Webinar ADAM 5-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM5-5.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 5 de 5
+- title: Ingreso de Facturas y Reportes
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada01
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Revisión de Guías de despacho, Movimientos e Inventarios y Devoluciones</span>.<br><br></p>
+- name: Clock
+- text: 51 minutos
+- alt: Webinar MADA 01-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA01-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 1 de 13
+- title: Movimientos
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada02
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Revisión de menú Tablas, Bodegas y Compras para cuadratura de Inventarios. Reportes correspondientes.</span></p>
+- name: Clock
+- text: 38 minutos
+- alt: WebinarMADA02-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA02-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 2 de 13
+- title: Compras
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada03
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Realizar revisión de menú Bajas y revisión de reportes de Inventarios, existencias y trazabilidad</span>.</p>
+- name: Clock
+- text: 33 minutos
+- alt: Webinar MADA 03-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA03-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 3 de 13
+- title: Bajas
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada04
+- text: Ver Webinar
+- name: Calendar
+- description: <div data-id="a61a6db" data-element_type="column"> <div> <div data-id="0c9da73" data-element_type="widget" data-widget_type="text-editor.default"> <div> <p><span>Revisión completa de Menú Cotizar: Hacer cotización; modificarla; hacer Orden de Trabajo (OT) y realizar Despacho.</span></p> </div> </div> </div> </div>
+- name: Clock
+- text: 66 minutos
+- alt: Webinar MADA 04-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA04-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 4 de 13
+- title: Cotizar
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada05
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Realizar revisión completa del Menú Planes: Planes de mantenimiento; Hojas de Vida; Reportes KPI</span>.</p>
+- name: Clock
+- text: 43 minutos
+- alt: Webinar MADA 05-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA05-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 5 de 13
+- title: Planes de Mantenimiento
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada06
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Saber cuánto tiempo estarán ocupados los activos como máquinas u otros y cuándo serán devueltas para volver a ser alquiladas.</span></p>
+- name: Clock
+- text: 39 minutos
+- alt: Webinar MADA 06-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA06-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 6 de 13
+- title: Disponibilidad
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada07
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Cómo estandarizar criterios de reparaciones, limpieza y daños del material recibido en devolución, para reporte de cobro a clientes</span>.</p>
+- name: Clock
+- text: 27 minutos
+- alt: Webinar MADA 07-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA07-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 7 de 13
+- title: Evaluación de Devoluciones
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada08
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Reporte Ejecutivo MADA; Reporte Gerencial MADA; Movimientos; Inventarios; Trazabilidad.</span></p>
+- name: Clock
+- text: 38 minutos
+- alt: Webinar MADA 08-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA08-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 8 de 13
+- title: Reportes Gráficos
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada09
+- text: Ver Webinar
+- name: Calendar
+- description: <p><span>Cómo establecer los precios para cada cliente, Maestro de Precios y Precios por Bodegas.<br>&nbsp;</span></p>
+- name: Clock
+- text: 25 minutos
+- alt: Webinar MADA 09-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA09-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 9 de 13
+- title: Precios
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada10
+- text: Ver Webinar
+- name: Calendar
+- description: <p>Realizar revisión de Estados de Pago y Facturas. Ajustes a Estados de Pago. Bodegas Vigentes y No Vigentes.</p>
+- name: Clock
+- text: 43 minutos
+- alt: Webinar MADA 10-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA10-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 10 de 13
+- title: Facturación y Cobro a Clientes
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada12
+- text: Ver Webinar
+- name: Calendar
+- description: <p>Cómo estimar ingresos futuros por cliente.<br><br>&nbsp;</p>
+- name: Clock
+- text: 13 minutos
+- alt: Webinar MADA 12-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA12-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 12 de 13
+- title: Presupuestos
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada13
+- text: Ver Webinar
+- name: Calendar
+- description: <p>Administración Agenda Contactos; Menú Tablas (Nº de decimales, usuarios, etc.); Menú Reportes.</p>
+- name: Clock
+- text: 46 minutos
+- alt: Webinar MADA 01-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA01-13.jpg
+- subtitle: 4 months ago
+- tag: Capítulo 13 de 13
+- title: Temas Varios
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#A
+- text: Ver Webinar
+- name: Calendar
+- description: <p>Menú «Tablas» creación de Equipos y Grupos en Sistema MADA. Extracto del Capítulo 2: "Compras".</p>
+- name: Clock
+- text: 8 minutos
+- alt: Webinar MADA extracto A
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADAextractoA.jpg
+- subtitle: 4 months ago
+- tag: Extracto A
+- title: Creación de Equipos y Grupos
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#B
+- text: Ver Webinar
+- name: Calendar
+- description: <p>Revisión de Inventarios Sistema MADA. Extracto del Capítulo 2: "Compras".<br><br></p>
+- name: Clock
+- text: 4 minutos
+- alt: Webinar MADA extracto B
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADAextractoB.jpg
+- subtitle: 4 months ago
+- tag: Extracto B
+- title: Revisión de Inventarios
+- name: User Tie
+- text: Jorge I. Prieto
+- href: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/MANUAL-ADAM-INQSOL_V3.pdf
+- text: Descargar PDF
+- name: Calendar
+- description: <p><br><br>&nbsp;</p>
+- name: Clock
+- text: 12hours
+- alt: ADAM
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/ADAMtarjeta.jpg
+- subtitle: 4 months ago
+- tag: Manual
+- title: ADAM: Manual de uso
+- name: User Tie
+- text: Inqsol
+- href: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/MADA3-V3_Optimize2.pdf
+- text: Descargar PDF
+- name: Calendar
+- description: <p>&nbsp;<br><br>&nbsp;</p>
+- name: Clock
+- text: 12hours
+- alt: MADAtarjeta
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/MADAtarjeta.jpg
+- subtitle: 4 months ago
+- tag: Manual
+- title: MADA: Manual de Uso
+- name: User Tie
+- text: Inqsol
+- href: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/2020-MADA-contenido.pdf
+- text: Descargar PDF
+- name: Calendar
+- description: <p>&nbsp;<br><br>&nbsp;</p>
+- name: Clock
+- text: 12hours
+- alt: MADA
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/MADAtarjeta.jpg
+- subtitle: 4 months ago
+- tag: Manual
+- title: Instructivo para usuario MADA
+- name: User Tie
+- text: Inqsol
+- href: https://repositoriobibliotecas.uv.cl/items/a2271e82-a8b8-4c02-8edf-eac361e8e97d
+- text: Ir al link
+- name: Calendar
+- description: <p>Diseño de un Sistema de Gestión de Devolución de Piezas de Andamios y de Moldajes Muro Contra Terreno.</p>
+- name: Clock
+- text: 12hours
+- alt: link
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/link.jpg
+- subtitle: 4 months ago
+- tag: Tesis
+- title: Gestión de Devolución de Piezas
+- name: University
+- text: UV
+- href: http://cybertesis.uach.cl/tesis/uach/2013/bpmfciu.37s/doc/bpmfciu.37s.pdf
+- text: Ir al link
+- name: Calendar
+- description: <p>Sistema de Control de Herramientas, Insumos y Materiales en Bodegas de Empresas Schwerter de Puerto Montt.</p>
+- name: Clock
+- text: 12hours
+- alt: link
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/link.jpg
+- subtitle: 4 months ago
+- tag: Tesis
+- title: Sistema de Control en Bodegas
+- name: University
+- text: USACH
+- href: https://repositorio.uchile.cl/bitstream/handle/2250/137693/Analisis-del-estado-actual-de-gestion-de-bodega-en-obras-de-construccion-de-edificacion-en-altura.pdf
+- text: Ir al link
+- name: Calendar
+- description: <p>Análisis del Estado Actual de Gestión de Bodega en Obras de Construcción de Edificación en Altura.</p>
+- name: Clock
+- text: 12hours
+- alt: link
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/link.jpg
+- subtitle: 4 months ago
+- tag: Tesis
+- title: Análisis de Gestión de Bodegas
+- name: University
+- text: UCH
+- href: https://repositorio.uchile.cl/bitstream/handle/2250/137403/Plan-estrategico-para-una-empresa-de-arriendo-de-maquinaria.pdf
+- text: Ir al link
+- name: Calendar
+- description: <p>Plan Estratégico para una Empresa de Arriendo de Maquinaria.<br><br></p>
+- name: Clock
+- text: 12hours
+- alt: link
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/link.jpg
+- subtitle: 4 months ago
+- tag: Tesis
+- title: Plan para Arriendo de Maquinaria
+- name: University
+- text: UCH

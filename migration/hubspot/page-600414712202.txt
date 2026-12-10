@@ -1,0 +1,82 @@
+## [0.0.0] banner-layouts (dnd_area-module-2)
+- current_page: ADAM System
+- parent_name: Home
+- href: https://inqsol.cl/en/
+- content: <p style="font-size: 30px; line-height: 1.25;"><span style="color: #eeeeee; font-family: Tahoma, Arial, Helvetica, sans-serif;">ADAM</span></p>
+- subtitle: Software Platforms
+- text: Discover More
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-one.png
+- alt: Girl with books
+## [1.1.0] image (widget_1716579399754)
+- alt: INQSOL ADAM platform logo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam%20inqsol.png
+## [1.1.0] title-content (dnd_area-module-12)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2>Digitize Your Construction Site Asset Management</h2>
+## [2.2.0] video-popup (module_171052289007212)
+- name: play
+- alt: INQSOL ADAM product video
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/portada_video_adam.png
+- video_link: https://youtu.be/MokS-FWr6U4?si=ikRT0_6xHh92raQR&autoplay=1
+## [2.2.0] button (module_171052289007213)
+- href: #demo
+- text: Request a Demo
+## [2.2.0] counter (module_171052289007216)
+- name: Building
+- counter_text: Construction Sites
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Truck
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: tag
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Handshake
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+## [2.2.0] title-content (module_17105228900729)
+- text: Request a Demo
+- href: https://www.hubspot.com/
+- href: https://www.hubspot.com/
+- content: <h1 style="font-size: 30px; font-weight: normal; line-height: 1.25;"><span style="color: #425b76; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Boost Jobsite Productivity with Better Cost Control</strong></span></h1> <p style="font-size: 16px; line-height: 1.25;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">ADAM is a web-based platform that streamlines on-site warehouse operations by digitizing the entire management process:</span></p> <ul style="line-height: 1.25; font-size: 16px;"> <li><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Manage rented assets</strong>, including formwork, scaffolding, tools, and machinery.</span></li> <li><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Manage services</strong>, including freight, debris removal, and equipment operating hours.</span></li> <li><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Track material orders</strong> and receipts.</span></li> </ul> <p style="line-height: 1.25; font-size: 16px;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">With ADAM, you can do all of the following in just a few clicks:</span></p> <ul style="font-size: 16px;"> <li style="line-height: 1.25;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Verify payment statem
+## [3.3.0] image (widget_1712334066554)
+- alt: ADAM platform on a desktop computer
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam-pc.png
+## [3.3.0] button (module_17123339442703)
+- href: https://www.adamchile.com/
+- text: ADAM Client Login
+## [4.4.0] rich_text (widget_1775591743864)
+- html: <p><span style="font-size: 18px; font-weight: bold;">Our approach to asset control focuses on two key relationships:</span><span style="white-space-collapse: preserve;"><br><br></span></p> <ul style="list-style-type: circle; font-size: 18px;"> <li><strong><em><span>Supplier–Construction Site Relationship</span></em></strong><br><span>ADAM centralizes information about equipment delivered to a construction site that must be returned to suppliers within a specified period (formwork, scaffolding, tools, and more). Key benefits for site operations include:</span></li> </ul> <ul style="list-style-type: square;"> <li><span>One-click inventory checks.</span></li> <li><span>Verification of supplier payment statements.</span></li> <li><span>Comparison of actual spending against the supplier's allocated budget</span></li> <li><span>Assigning formwork and scaffolding to specific structures or work areas to avoid leaving components behind and ensure complete, timely returns in line with the supplier's budget or contract.</span></li> </ul> <ul style="list-style-type: circle; font-size: 18px;"> <li><strong><em><span>Warehouse–Field Operations Relationship</span></em></strong><br><span>ADAM's Kardex module provides full traceability for tools and equipment issued to field workers, supported by digital issue and return receipts. Key benefits for site warehouse managers include:</span></li> </ul> <ul style="list-style-type: square;"> <li><span>Know who has each tool and item of personal prote
+## [5.5.0] rich_text (widget_1710523129107)
+- html: <h1 style="font-size: 30px;"><img src="https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/grafica_inqsol_llena.png" width="104" height="180" loading="lazy" alt="grafica_inqsol_llena" style="height: auto; max-width: 100%; width: 104px; float: right; margin-left: 10px; margin-right: 0px;">What ADAM Can Do for Your Construction Site:</h1> <ol> <li style="font-size: 20px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Up-to-Date Supplier Inventory Control</strong></span><br><span style="font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">ADAM records delivery and return notes for items entering and leaving the construction site. The system tracks both rented and purchased items, calculating rental charges based on how long they remain on site. </span><br><br><span style="font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Rented items can also be assigned to specific structures or work areas. This lets you see (a) how many components make up each structure and (b) the total rental cost of those components. This is especially useful for managing formwork because it supports accurate, timely returns.</span><br><br><span style="font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"></span></li> <li style="font-size: 20px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Verify Supplier Payment Statements i
+## [6.6.0] linked_image (widget_1710524115418)
+- alt: ADAM actual vs. budgeted spending dashboard
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_gasto_y_presupuesto.png
+## [6.6.0] rich_text (widget_1711979163773)
+- html: <h1 style="font-size: 30px;">ADAM Management Reports:</h1> <p><img src="https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/notebook_adam.png" width="428" height="320" loading="lazy" alt="notebook_adam" style="height: auto; max-width: 100%; width: 428px; margin-left: 10px; margin-right: 0px; float: right;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">ADAM includes executive reports that support management and decision-making for rented assets, tools, materials, and related services:&nbsp;</span></p> <ul style="line-height: 2;"> <li><span style="background-color: transparent; letter-spacing: 0.1px; font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Actual spending vs. budget.</span></li> <li><span style="background-color: transparent; letter-spacing: 0.1px; font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Cost of damaged materials.</span></li> <li><span style="background-color: transparent; letter-spacing: 0.1px; font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Supplier asset inventories.</span></li> <li><span style="background-color: transparent; letter-spacing: 0.1px; font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Supplier payment statements.</span></li> <li><span style="background-color: transparent; letter-spacing: 0.1px; font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Transportation costs by supplier.</span
+## [6.6.0] linked_image (widget_1711981523221)
+- alt: ADAM rented asset management screen
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_activos_arriendo.png
+## [6.6.0] linked_image (widget_1711981557657)
+- alt: ADAM equipment return tracking screen
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_control_devoluciones.png
+## [6.6.0] linked_image (widget_1711981586274)
+- alt: ADAM inbound and outbound transport records
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_transporte_ingreso_salida.png
+## [6.6.0] linked_image (widget_1711981602619)
+- alt: ADAM tool assignment and reporting screen
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_cargos.png
+## [7.7.0] rich_text (widget_1775592205007)
+- html: <h2>To Our Valued Customers: Thank You for Your Trust!</h2> <ul> <li> <p><span>Constructora BERSA</span></p> </li> <li> <p><span>Constructora Bravo Izquierdo</span></p> </li> <li> <p><span>Constructora Boetsch</span></p> </li> <li> <p><span>Constructora Ignacio Hurtado</span></p> </li> <li> <p><span>Constructora Echeverría Izquierdo</span></p> </li> <li> <p><span>Constructora Copahue</span></p> </li> <li> <p><span>Constructora SUDAMERICANA</span></p> </li> <li> <p><span>Constructora DEMOCORP</span></p> </li> <li> <p><span>Constructora EBCO</span></p> </li> <li> <p><span>Constructora Guzmán y Larraín</span></p> </li> <li> <p><span>Constructora ICAFAL</span></p> </li> <li> <p><span>Constructora Imagina</span></p> </li> <li> <p><span>Constructora INARCO</span></p> </li> <li> <p><span></span><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora Lo Campino</span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora Möller</span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora Puga y Mujica</span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora SACYR</span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora TEMPOMAINO</span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora Terrafirme</span></p> </li> </ul> <p>&nbs
+## [8.8.0] form (widget_1710525126160)
+- form_title: Request Your Free Demo
+- message: Thanks for submitting the form.
+- form_id: 6ca2a103-aa0c-4a86-b1a6-3312b1dc8baf
+- message: <p><strong><span>Thank You for Reaching Out!</span></strong></p> <p><span>We've received your request. Our team will contact you shortly to discuss how INQSOL can help your business.</span></p>

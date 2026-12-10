@@ -1,0 +1,93 @@
+## [0.0.0] banner-layouts (dnd_area-module-2)
+- current_page: Sistema ADAM
+- parent_name: Inicio
+- href: https://inqsol.cl/es-cl/
+- content: <p style="font-size: 30px; line-height: 1.25;"><span style="color: #eeeeee; font-family: Tahoma, Arial, Helvetica, sans-serif;">ADAM</span></p>
+- subtitle: Plataformas informáticas
+- text: Discover More
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-one.png
+- alt: Girl with books
+## [1.1.0] image (widget_1716579399754)
+- alt: Logo de ADAM
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam%20inqsol.png
+## [1.1.0] title-content (dnd_area-module-12)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h1 style="text-align: center;">Software de gestión de activos e inventarios para constructoras</h1>
+## [2.2.0] video-popup (module_171052289007212)
+- name: play
+- alt: Video de presentación de ADAM, software de control de bodegas en obra
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/portada_video_adam.png
+- video_link: https://youtu.be/MokS-FWr6U4?si=ikRT0_6xHh92raQR&autoplay=1
+## [2.2.0] button (module_171052289007213)
+- href: #demo
+- text: Quiero una demostración
+## [2.2.0] counter (module_171052289007216)
+- name: Building
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Truck
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: tag
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Handshake
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+## [2.2.0] title-content (module_17105228900729)
+- text: Quiero una demostración
+- href: https://www.hubspot.com/
+- href: https://www.hubspot.com/
+- content: <h2 style="font-size: 30px; font-weight: normal; line-height: 1.25; text-align: justify;"><span style="color: #425b76; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Aumenta la productividad en tus obras a través de un mejor control de los costos</strong></span></h2> <p style="font-size: 16px; line-height: 1.25;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">ADAM es una plataforma web que optimiza el control de tus bodegas en obra, digitalizando toda la gestión:</span></p> <ul style="line-height: 1.25; font-size: 16px;"> <li><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Controla los activos arrendados</strong>, como encofrados, andamios, herramientas y maquinaria.</span></li> <li><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Controla los servicios</strong>, como fletes, &nbsp;retiro de escombros y horas máquina.</span></li> <li><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Controla los pedidos</strong> y recepciones de materiales.</span></li> </ul> <p style="line-height: 1.25; font-size: 16px;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">En nuestra plataforma ADAM, con sólo un par de clics, puedes:</span></p> <ul style="font-size: 16px;"> <li style="line-height: 1.25;"><span style="color: #000000; font-family: 'Trebuchet MS', Gene
+## [3.3.0] image (widget_1712334066554)
+- alt: Plataforma ADAM de control de bodegas en obra en un computador
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam-pc.png
+## [3.3.0] button (module_17123339442703)
+- href: https://www.adamchile.com/
+- text: Acceso Clientes ADAM
+## [4.4.0] rich_text (widget_1775591743864)
+- html: <p><span style="font-size: 18px; font-weight: bold;">Nuestro objetivo ha sido el control de activos desde dos perspectivas:</span><span style="white-space-collapse: preserve;"><br><br></span></p> <ul style="list-style-type: circle; font-size: 18px;"> <li><strong><em><span>Relación Proveedor - Obra</span></em></strong><br><span>En esta materia ADAM ayuda a centralizar la información de los equipos que llegan a Obra y deben ser devueltos al proveedor en un tiempo determinado (Moldajes, andamios, herramientas, otros). Los beneficios de su uso al interior de la Obra entre los más importantes tenemos:</span></li> </ul> <ul style="list-style-type: square;"> <li><span>Inventarios con un clic.</span></li> <li><span>Verificación de Estados de Pago a proveedores.</span></li> <li><span>Comparación del Gasto Real vs. el Presupuesto asignado al proveedor</span></li> <li><span>Utilización de “estructuras” o destinos para moldajes y andamios con la intención de no dejar piezas rezagadas y generar devoluciones integrales de acuerdo al presupuesto o contrato establecido con el proveedor.</span></li> </ul> <ul style="list-style-type: circle; font-size: 18px;"> <li><strong><em><span>Relación Bodega - Terreno</span></em></strong><br><span>Con el módulo Kárdex de ADAM podrás tener trazabilidad completa sobre tus equipos entregados a los trabajadores de terreno con comprobante (vale de entrega/devolución) de entrega digital. Los beneficios para los administradores de las bodegas de obras serían lo
+## [5.5.0] rich_text (widget_1710523129107)
+- html: <img src="https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/grafica_inqsol_llena.png" width="104" height="180" loading="lazy" alt="" style="height: auto; max-width: 100%; width: 104px; float: right; margin-left: 10px; margin-right: 0px;"><h2>Lo que ADAM hace por tu obra: control de activos, inventarios y bodegas</h2> <ol> <li style="font-size: 20px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Control actualizado de inventarios de proveedores</strong></span><br><span style="font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">En ADAM se registran las guías de entrada y salida de elementos en la obra de construcción, por lo tanto el Sistema mantiene sus cantidades en alquiles como las que han sido compradas al proveedor calculando los valores de arriendo de acuerdo a su permanencia en la obra. </span><br><br><span style="font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Además es posible asignar destinos (estructuras) dentro de la obra a los elementos en alquiler lo que permite saber: a) Cuántas partes y piezas componen la estructura y, b) Cuánto estamos pagando por el alquiler de todas las piezas de cada estructura definida. Esto es muy valioso para la administración de moldajes/encofrados, pues permite realizar devoluciones asertivas (en cantidades y tiempo).</span><br><br><span style="font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"></s
+## [6.6.0] linked_image (widget_1710524115418)
+- alt: Reporte de ADAM: gasto real vs. presupuesto
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_gasto_y_presupuesto.png
+## [6.6.0] rich_text (widget_1711979163773)
+- html: <h2 style="font-size: 30px;">Reportes de gestión de ADAM: gasto real vs. presupuesto</h2> <p><img src="https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/notebook_adam.png" width="428" height="320" loading="lazy" alt="Reportes de gestión de ADAM en un notebook" style="height: auto; max-width: 100%; width: 428px; margin-left: 10px; margin-right: 0px; float: right;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">ADAM incorpora una serie de reportes ejecutivos que facilitan la gestión y toma de decisiones respecto de los activos en arriendo, herramientas, materiales, y servicios asociados:&nbsp;</span></p> <ul style="line-height: 2;"> <li><span style="background-color: transparent; letter-spacing: 0.1px; font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Gasto real vs. presupuesto.</span></li> <li><span style="background-color: transparent; letter-spacing: 0.1px; font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Costo de materiales dañados.</span></li> <li><span style="background-color: transparent; letter-spacing: 0.1px; font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Inventarios de activos de proveedores.</span></li> <li><span style="background-color: transparent; letter-spacing: 0.1px; font-size: 14px; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Estados de pagos de proveedores.</span></li> <li><span style="background-color: transparent; letter-spacing:
+## [6.6.0] linked_image (widget_1711981523221)
+- alt: ADAM: control de activos en arriendo en obra
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_activos_arriendo.png
+## [6.6.0] linked_image (widget_1711981557657)
+- alt: ADAM: control de devoluciones de equipos al proveedor
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_control_devoluciones.png
+## [6.6.0] linked_image (widget_1711981586274)
+- alt: ADAM: control de transporte de ingreso y salida en obra
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_transporte_ingreso_salida.png
+## [6.6.0] linked_image (widget_1711981602619)
+- alt: ADAM: cargo de herramientas y equipos al personal en obra
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam_cargos.png
+## [7.7.0] rich_text (widget_1775592205007)
+- html: <h2>A nuestros actuales clientes gracias por su preferencia y confianza:</h2> <ul> <li> <p><span>Constructora BERSA, </span></p> </li> <li> <p><span>Constructora Bravo Izquierdo, </span></p> </li> <li> <p><span>Constructora Boetsch, </span></p> </li> <li> <p><span>Constructora Ignacio Hurtado, </span></p> </li> <li> <p><span>Constructora Echeverría Izquierdo, </span></p> </li> <li> <p><span>Constructora Copahue, </span></p> </li> <li> <p><span>Constructora SUDAMERICANA, </span></p> </li> <li> <p><span>Constructora DEMOCORP, </span></p> </li> <li> <p><span>Constructora EBCO, </span></p> </li> <li> <p><span>Constructora Guzmán y Larraín, </span></p> </li> <li> <p><span>Constructora ICAFAL, </span></p> </li> <li> <p><span>Constructora Imagina, </span></p> </li> <li> <p><span>Constructora INARCO, </span></p> </li> <li> <p><span></span><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora Lo Campino, </span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora Möller, </span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora Puga y Mujica, </span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora SACYR, </span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;">Constructora TEMPOMAINO y </span></p> </li> <li> <p><span style="letter-spacing: 0.1px; background-color: transparent;"
+## [9.9.0] form (widget_1710525126160)
+- form_title: ¡Solicita un demo sin costo aquí!
+- message: Thanks for submitting the form.
+- form_id: 91177f4a-db21-4196-be32-4dccf36bea6f
+- message: <span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Gracias por enviar el formulario.</span>
+## [999.8.0] inqsol_faq_con_schema (dnd_area-module-13)
+- titulo: Preguntas frecuentes sobre ADAM
+- respuesta: ADAM es una plataforma web para constructoras que digitaliza la bodega de obra: controla los activos arrendados (moldajes, andamios, maquinaria y herramientas), los servicios como fletes, retiro de escombros y horas máquina, y los pedidos y recepciones de materiales.
+- pregunta: ¿Qué es ADAM y para quién es?
+- respuesta: ADAM registra las guías de entrada y salida de cada elemento, calcula el costo del arriendo según su permanencia en obra y permite asignar las piezas a cada estructura, para saber cuánto se paga por ellas y devolverlas a tiempo.
+- pregunta: ¿Cómo ayuda ADAM a controlar el arriendo de moldajes y encofrados?
+- respuesta: Sí. ADAM entrega la verificación de estados de pago en tres formatos (Vertical, Matriz y Resumen por Equipos), para el mes en curso o el período que elijas.
+- pregunta: ¿Puedo verificar los estados de pago de mis proveedores?
+- respuesta: ADAM se usa en más de 750 obras y con 25.686 proveedores. Nuestros clientes reportan en promedio un 80% menos de robo de equipos y una hora diaria menos de espera en la entrega y devolución de herramientas en bodega.
+- pregunta: ¿Qué resultados han tenido otras constructoras con ADAM?
+- app_nombre: Sistema ADAM
+- app_descripcion: Software web para constructoras que controla activos arrendados, moldajes, andamios, inventarios de bodega de obra y estados de pago de proveedores.

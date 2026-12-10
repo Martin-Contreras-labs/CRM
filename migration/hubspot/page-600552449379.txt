@@ -1,0 +1,372 @@
+## [0.0.0] banner-layouts (dnd_area-module-2)
+- current_page: Resources
+- parent_name: Home
+- href: https://inqsol.cl/en/
+- content: <p style="font-size: 30px; line-height: 1.25;"><span style="color: #eeeeee; font-family: Tahoma, Arial, Helvetica, sans-serif;">Training, <br>Tutorials &amp; More</span></p>
+- subtitle: Available Resources
+- text: Discover More
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-one.png
+- alt: Girl with books
+## [1.1.0] title-content (dnd_area-module-12)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2>Tutorials, Webinars &amp; More</h2> <p>At <strong>Inqsol </strong>, we have created and curated a collection of short videos and documents for anyone interested in learning more about warehouse management and how our ADAM and MADA platforms work, as well as for existing users looking to refresh their knowledge on specific topics.</p>
+- subtitle: We're here to help...
+## [1.1.0] listing-layouts (dnd_area-module-13)
+- href: /es-cl/webinar_adam#kardex
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>How to use the ADAM Kárdex app and its benefits: reserve equipment or tools directly from the field and speed up handovers</span>.</p>
+- name: Clock
+- text: 46 min
+- alt: kardex
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/kardex.jpg
+- subtitle: 4 months ago
+- tag: Launch
+- title: ADAM Kárdex App
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_1
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>Creating delivery notes, recording&nbsp;</span><span>stock movements, reviewing inventory and </span><span>returns to suppliers</span>.</p>
+- name: Clock
+- text: 35 min
+- alt: Webinar ADAM 1-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM1-5.jpg
+- subtitle: 4 months ago
+- tag: Chapter 1 of 5
+- title: Delivery Notes and Stock Movements
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_2
+- text: Watch Webinar
+- name: Calendar
+- description: <div data-id="89d4928" data-element_type="column"> <div> <div data-id="993f861" data-element_type="widget" data-widget_type="text-editor.default"> <div> <p><span>Creating and reviewing supplier payment statements.<br><br></span><span></span></p> </div> </div> </div> </div>
+- name: Clock
+- text: 39 min
+- alt: Webinar ADAM 2-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM2-5.jpg
+- subtitle: 4 months ago
+- tag: Chapter 2 of 5
+- title: Supplier Payment Statements
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_3
+- text: Watch Webinar
+- name: Calendar
+- description: <section data-id="98f0414" data-element_type="section"> <div> <div data-id="107f284" data-element_type="column"> <div> <div data-id="fe71db6" data-element_type="widget" data-widget_type="text-editor.default"> <div> <p><span>Exploring the Kárdex menu to accurately track tools assigned to workers on a construction site.</span></p> </div> </div> </div> </div> </div> </section>
+- name: Clock
+- text: 46 min
+- alt: Webinar ADAM 3-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM3-5.jpg
+- subtitle: 4 months ago
+- tag: Chapter 3 of 5
+- title: Tool Assignments
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_4
+- text: Watch Webinar
+- name: Calendar
+- description: <div data-id="e4814f9" data-element_type="column"> <div> <div data-id="b2c9eeb" data-element_type="widget" data-widget_type="text-editor.default"> <div> <p><span>Creating and monitoring budgets by supplier.&nbsp; Tracking planned costs and comparing them with actual on-site spending.</span></p> </div> </div> </div> </div>
+- name: Clock
+- text: 45 min
+- alt: Webinar ADAM 4-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM4-5.jpg
+- subtitle: 4 months ago
+- tag: Chapter 4 of 5
+- title: Supplier Budgets
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_adam#webinar_adam_5
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>Entering supplier invoices. Reviewing, analyzing and using reports, charts and the Executive Report</span>.</p>
+- name: Clock
+- text: 45 min
+- alt: Webinar ADAM 5-5
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/webinarADAM5-5.jpg
+- subtitle: 4 months ago
+- tag: Chapter 5 of 5
+- title: Invoice Entry and Reports
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada01
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>Reviewing delivery notes, stock movements, inventories and returns</span>.<br><br></p>
+- name: Clock
+- text: 51 min
+- alt: Webinar MADA 01-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA01-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 1 of 13
+- title: Stock Movements
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada02
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>Reviewing the Tables, Warehouses and Purchasing menus to reconcile inventory, along with the relevant reports.</span></p>
+- name: Clock
+- text: 38 min
+- alt: WebinarMADA02-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA02-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 2 of 13
+- title: Purchasing
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada03
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>Exploring the Write-offs menu and reviewing inventory, stock-on-hand and traceability reports</span>.</p>
+- name: Clock
+- text: 33 min
+- alt: Webinar MADA 03-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA03-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 3 of 13
+- title: Asset Write-offs
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada04
+- text: Watch Webinar
+- name: Calendar
+- description: <div data-id="a61a6db" data-element_type="column"> <div> <div data-id="0c9da73" data-element_type="widget" data-widget_type="text-editor.default"> <div> <p><span>A complete walkthrough of the Quotations menu: creating and editing a quote, generating a Work Order (WO) and processing dispatch.</span></p> </div> </div> </div> </div>
+- name: Clock
+- text: 66 min
+- alt: Webinar MADA 04-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA04-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 4 of 13
+- title: Quotations
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada05
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>A complete walkthrough of the Plans menu: maintenance plans, equipment history records and KPI reports</span>.</p>
+- name: Clock
+- text: 43 min
+- alt: Webinar MADA 05-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA05-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 5 of 13
+- title: Maintenance Plans
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada06
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>Find out how long assets such as machinery will remain in use and when they are expected to be returned and available for rent again.</span></p>
+- name: Clock
+- text: 39 min
+- alt: Webinar MADA 06-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA06-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 6 of 13
+- title: Availability
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada07
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>How to standardize assessment criteria for repairs, cleaning and damage to returned equipment, to support charges to customers</span>.</p>
+- name: Clock
+- text: 27 min
+- alt: Webinar MADA 07-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA07-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 7 of 13
+- title: Return Assessments
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada08
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>MADA Executive Report; MADA Management Report; Stock Movements; Inventory; Traceability.</span></p>
+- name: Clock
+- text: 38 min
+- alt: Webinar MADA 08-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA08-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 8 of 13
+- title: Graphical Reports
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada09
+- text: Watch Webinar
+- name: Calendar
+- description: <p><span>How to set prices for each customer, manage the Master Price List and configure prices by warehouse.<br>&nbsp;</span></p>
+- name: Clock
+- text: 25 min
+- alt: Webinar MADA 09-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA09-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 9 of 13
+- title: Pricing
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada10
+- text: Watch Webinar
+- name: Calendar
+- description: <p>Reviewing payment statements and invoices. Adjusting payment statements. Active and inactive warehouses.</p>
+- name: Clock
+- text: 43 min
+- alt: Webinar MADA 10-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA10-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 10 of 13
+- title: Invoicing and Customer Collections
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada12
+- text: Watch Webinar
+- name: Calendar
+- description: <p>How to forecast future revenue by customer.<br><br>&nbsp;</p>
+- name: Clock
+- text: 13 min
+- alt: Webinar MADA 12-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA12-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 12 of 13
+- title: Budgets
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#mada13
+- text: Watch Webinar
+- name: Calendar
+- description: <p>Managing the Contact Directory; the Tables menu (number of decimal places, users, etc.); and the Reports menu.</p>
+- name: Clock
+- text: 46 min
+- alt: Webinar MADA 01-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA01-13.jpg
+- subtitle: 4 months ago
+- tag: Chapter 13 of 13
+- title: Other Topics
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#A
+- text: Watch Webinar
+- name: Calendar
+- description: <p>Creating equipment and groups in the MADA system using the “Tables” menu. Excerpt from Chapter 2: “Purchasing”.</p>
+- name: Clock
+- text: 8 min
+- alt: Webinar MADA extracto A
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADAextractoA.jpg
+- subtitle: 4 months ago
+- tag: Excerpt A
+- title: Creating Equipment and Groups
+- name: User Tie
+- text: Jorge I. Prieto
+- href: /es-cl/webinar_mada#B
+- text: Watch Webinar
+- name: Calendar
+- description: <p>Reviewing inventory in the MADA system. Excerpt from Chapter 2: “Purchasing”.<br><br></p>
+- name: Clock
+- text: 4 min
+- alt: Webinar MADA extracto B
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADAextractoB.jpg
+- subtitle: 4 months ago
+- tag: Excerpt B
+- title: Inventory Review
+- name: User Tie
+- text: Jorge I. Prieto
+- href: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/MANUAL-ADAM-INQSOL_V3.pdf
+- text: Download PDF
+- name: Calendar
+- description: <p><br><br>&nbsp;</p>
+- name: Clock
+- text: 12hours
+- alt: ADAM
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/ADAMtarjeta.jpg
+- subtitle: 4 months ago
+- tag: Manual
+- title: ADAM: User Manual
+- name: User Tie
+- text: Inqsol
+- href: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/MADA3-V3_Optimize2.pdf
+- text: Download PDF
+- name: Calendar
+- description: <p>&nbsp;<br><br>&nbsp;</p>
+- name: Clock
+- text: 12hours
+- alt: MADAtarjeta
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/MADAtarjeta.jpg
+- subtitle: 4 months ago
+- tag: Manual
+- title: MADA: User Manual
+- name: User Tie
+- text: Inqsol
+- href: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/2020-MADA-contenido.pdf
+- text: Download PDF
+- name: Calendar
+- description: <p>&nbsp;<br><br>&nbsp;</p>
+- name: Clock
+- text: 12hours
+- alt: MADA
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/MADAtarjeta.jpg
+- subtitle: 4 months ago
+- tag: Manual
+- title: MADA User Guide
+- name: User Tie
+- text: Inqsol
+- href: https://repositoriobibliotecas.uv.cl/items/a2271e82-a8b8-4c02-8edf-eac361e8e97d
+- text: View Link
+- name: Calendar
+- description: <p>Design of a Return Management System for Scaffolding and Retaining-Wall Formwork Components.</p>
+- name: Clock
+- text: 12hours
+- alt: link
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/link.jpg
+- subtitle: 4 months ago
+- tag: Thesis
+- title: Component Return Management
+- name: University
+- text: UV
+- href: http://cybertesis.uach.cl/tesis/uach/2013/bpmfciu.37s/doc/bpmfciu.37s.pdf
+- text: View Link
+- name: Calendar
+- description: <p>A Control System for Tools, Supplies and Materials in the Warehouses of Schwerter Companies in Puerto Montt.</p>
+- name: Clock
+- text: 12hours
+- alt: link
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/link.jpg
+- subtitle: 4 months ago
+- tag: Thesis
+- title: Warehouse Control System
+- name: University
+- text: USACH
+- href: https://repositorio.uchile.cl/bitstream/handle/2250/137693/Analisis-del-estado-actual-de-gestion-de-bodega-en-obras-de-construccion-de-edificacion-en-altura.pdf
+- text: View Link
+- name: Calendar
+- description: <p>An Analysis of Current Warehouse Management Practices at High-Rise Construction Sites.</p>
+- name: Clock
+- text: 12hours
+- alt: link
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/link.jpg
+- subtitle: 4 months ago
+- tag: Thesis
+- title: Warehouse Management Analysis
+- name: University
+- text: UCH
+- href: https://repositorio.uchile.cl/bitstream/handle/2250/137403/Plan-estrategico-para-una-empresa-de-arriendo-de-maquinaria.pdf
+- text: View Link
+- name: Calendar
+- description: <p>A Strategic Plan for a Machinery Rental Company.<br><br></p>
+- name: Clock
+- text: 12hours
+- alt: link
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/link.jpg
+- subtitle: 4 months ago
+- tag: Thesis
+- title: Equipment Rental Business Plan
+- name: University
+- text: UCH
+- tab_links: Short Videos

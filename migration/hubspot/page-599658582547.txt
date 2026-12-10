@@ -1,0 +1,246 @@
+## [0.0.0] rich_text (widget_1701136372701)
+- html: <h2 style="font-size: 24px; line-height: 1.5;"><span style="color: #eeeeee; font-family: Tahoma, Arial, Helvetica, sans-serif;">Plataforma de gestión de activos</span></h2> <p style="font-size: 18px; line-height: 1.5;"><span style="font-family: Tahoma, Arial, Helvetica, sans-serif; color: #999999;">Aumentamos la productividad en la construcción a través de un mejor control de los activos en y para las obras.</span></p>
+## [0.0.0] linked_image (widget_1701136384145)
+- alt: inqsol_logo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/inqsol_logo.png
+## [0.0.0] button (widget_1701137177220)
+- href: #contacto
+- text: QUIERO SABER MÁS
+## [0.0.0] linked_image (widget_1701136392635)
+- alt: grafica_inqsol_mixta
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/grafica_inqsol_mixta.png
+## [0.0.0] linked_image (widget_1701138276943)
+- alt: grafica_inqsol_mixta_2
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/grafica_inqsol_mixta_2.png
+## [1.1.0] title-content (dnd_area-module-20)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2>Digitalizamos la gestión de los activos para las obras y faenas críticas</h2>
+- subtitle: Nuestras soluciones...
+## [2.2.0] title-content (module_17634816035818)
+- text: Más información sobre Kárdex
+- href: https://www.hubspot.com/
+- content: <h2 style="font-size: 30px;">&nbsp;</h2> <h2 style="font-size: 30px;"><em>Sistema centralizado 100% trazable para la entrega, control y gestión de Herramientas y Elementos de Protección Personal (EPP) en&nbsp; Industrias críticas</em></h2>
+- subtitle: NUEVO - KARDEX EPP
+## [2.2.0] linked_image (widget_1763483293607)
+- alt: ChatGPT Image 24 oct 2025, 03_55_05 p.m.
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/ChatGPT%20Image%2024%20oct%202025%2c%2003_55_05%20p.m..png
+## [3.3.0] rich_text (widget_1763481936551)
+- html: <h3 style="text-align: center;">Con Kárdex sabrás al instante</h3> <ul style="font-size: 16px;"> <li> <p style="font-weight: bold; font-size: 16px;"><span style="background-color: #ffffff; color: #999999;"><strong>Quién tiene</strong> cada Herramienta y Elemento de Protección Personal (EPP)</span></p> </li> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><strong>Desde hace cuánto tiempo</strong> las tiene en su poder y quién autorizó - Trazabilidad completa</span></p> </li> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><strong>Documento Firmado Digital PDF</strong> para cada recepción de Herramientas y/o entrega de EPP</span></p> </li> <li> <p style="font-weight: bold; font-size: 16px;"><span style="background-color: #ffffff; color: #999999;"><span style="color: #999999;"><strong>Ficha por trabajador</strong> con todos los haberes</span> en herramientas a su cargo más historial completo de recepción de EPP</span></p> </li> </ul> <h2 style="text-align: center; line-height: 1.5; font-size: 18px;"><em>"Si eres profesional de seguridad con el acceso web de Kárdex, desde tu teléfono, podrás realizar reservas autorizadas para retiro en bodega de EPPs sin uso de radios ni paseos innecesarios en tu industria"</em></h2>
+## [4.4.0] button (module_171201192040012)
+- href: #contacto
+- text: Quiero una demostración
+## [4.4.0] counter (module_171201192040015)
+- name: Building
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Truck
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: tag
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Handshake
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+## [4.4.0] title-content (module_17120119204008)
+- text: Más información sobre ADAM
+- href: https://www.hubspot.com/
+- content: <a id="adam" data-hs-anchor="true"></a> <h1 style="font-size: 30px; font-weight: normal; line-height: 1.25;"><span style="color: #999999; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><img src="https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/ADAM_logo.png" width="282" height="90" loading="lazy" alt="ADAM_logo" style="height: auto; max-width: 100%; width: 282px; margin: 0px 0px 15px;"><br><strong>Aumenta la productividad &nbsp;en tus obras a través de un mejor control de los costos</strong></span></h1> <p style="font-size: 16px; line-height: 1.25;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">ADAM es una plataforma web que optimiza el control de tus bodegas en obra, digitalizando toda la gestión:</span></p> <ul style="line-height: 1.25; font-size: 16px;"> <li><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Controla los activos arrendados</strong>, como encofrados, andamios, herramientas y maquinaria.</span></li> <li><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Controla los servicios</strong>, como fletes, &nbsp;retiro de escombros y horas máquina.</span></li> <li><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Controla los pedidos</strong> y recepciones de materiales.</span></li> </ul> <p style="line-height: 1.25; font-size: 16px;"><span style="color: #000000; font-fa
+## [4.4.0] video_prototype (widget_1793138444891)
+## [4.4.0] video (widget_1793138489525)
+- embed_html: <video controls playsinline preload="metadata" style="width: 100%; max-width: 900px; height: auto; border-radius: 12px;" > <source src="https://inqsol-public.s3.us-east-2.amazonaws.com/adam/promocional.mp4" type="video/mp4" > Tu navegador no admite videos HTML5. </video>
+## [5.5.0] image (module_17123352190544)
+- alt: adam-pc
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/adam-pc.png
+## [5.5.0] button (module_17123352190546)
+- href: https://www.adamchile.com/
+- text: Acceso Clientes ADAM
+## [6.6.0] title-content (module_171201193339011)
+- text: Más información sobre MADA
+- href: https://www.hubspot.com/
+- content: <a id="mada" data-hs-anchor="true"></a> <h1 style="font-size: 30px; font-weight: normal; line-height: 1.5;"><span style="color: #999999; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><img src="https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada_imagotipo.png" width="279" height="80" loading="lazy" alt="mada_imagotipo" style="height: auto; max-width: 100%; width: 279px; margin: 5px 0px;"><br><strong>Administra tu negocio de arriendos</strong></span></h1> <p style="font-size: 16px; line-height: 1.25;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">MADA es un sistema web desarrollado especialmente <strong>para quienes se dedican al negocio del arriendo</strong> de equipos, maquinarias, vehículos o elementos (moldajes, andamios, etc.).<br><br>MADA <strong>permite aumentar la eficiencia</strong> en todos los procesos previos a la contabilidad,<strong> integrando en una sola herramienta</strong> las áreas comerciales, operacionales, logísticas y administración de los activos.<br><br><strong>MADA se integra con cualquier ERP</strong> del mercado, haciendo fácil la tarea de facturación mensual y cobranza. </span></p> <p style="font-size: 16px; line-height: 1.25;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Gracias a MADA, <strong>el equipo de administración se ahorra muchas horas</strong> y hasta días de trabajo frente a innumerables planillas de cálculo.<br><br>Con MADA <st
+## [6.6.0] counter (module_171201193339014)
+- name: Closed Captioning
+- counter_text: Centros de costo
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Dolly
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Handshake
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+## [6.6.0] image (module_17120119333909)
+- alt: MADA-servicios-sin-slogan
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/Imported%20sitepage%20images/MADA-servicios-sin-slogan.jpeg
+## [7.7.0] button (module_17123352297789)
+- href: https://www.madainqsol.com/
+- text: Acceso Clientes MADA
+## [7.7.0] image (module_171233522977811)
+- alt: mada-pc
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada-pc.png
+## [8.8.0] text (widget_1702584066573)
+- value: Lo que dicen nuestros clientes:
+## [8.8.0] testimonials (widget_1710513923869)
+- client_information: <h5>Roberto Ugarte Tupper</h5> <p>Gerente de Construcción<br><strong>Inmobiliaria y Constructora TerraFirme</strong></p>
+- content: <p style="padding-left: 40px;">Uno de nuestros dolores de cabeza más recurrente en las obras es el control de arriendo de herramientas y equipos en general, siendo en particular el moldaje lejos es más incidente en costo. En este contexto comenzamos a usar ADAM hace ya 3 años y lo implementamos como un estándar en todas las obras para controlar avance, pérdidas, uso eficiente, entre otras cosas de los equipos. Para aprobar cualquier pago de estos insumos lo contrastamos con los informes de gestión que tiene ADAM. De esta manera se ha transformado en un socio estratégico de control para poder desarrollar nuestra labor con tranquilidad y confianza..</p>
+- alt: terrafirme
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/terrafirme.jpeg
+- client_information: <h5>José Ignacio Toro de la Fuente</h5> <p>Gerente Equipos, Maquinaria y Logística.<br>Constructora Bravo Izquierdo</p>
+- content: <p style="padding-left: 40px;">Las soluciones MADA y ADAM son las herramientas que nos han permitido administrar nuestros activos y los de terceros, cumpliendo con las expectativas de nuestro desarrollo logístico. A partir de un persistente trabajo colaborativo con Inqsol, sus desarrolladores, hemos podido incorporar herramientas de gestión que, nos hacían falta y agregan aún más valor a estas herramientas, hemos avanzado en la digitalización de los procesos y en nuestra operación logística. Sin dudas la apertura y disposición a la mejora continua con la participación de sus clientes es una virtud muy relevante de nuestros, ahora , socios estratégicos.</p>
+- alt: logo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/Imported%20sitepage%20images/logo.jpg
+## [9.9.0] blog-related-posts (widget_1727446241678)
+- related_post_heading: Artículos de Blog
+## [10.10.0] text (module_1710852201056)
+- value: Estos son algunos clientes que han preferido nuestros sistemas:
+## [10.10.0] logo_grid (widget_1702583904687)
+- alt: logo-bersa
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/logo-bersa.svg
+- alt: bravo_izquierdo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/bravo_izquierdo.png
+- alt: Boetsch
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/boetsch.png
+- alt: copahue
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/copahue.png
+- alt: cosud
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/cosud.png
+- alt: democorp
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/democorp.png
+- alt: ebco
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/ebco.png
+- alt: echeverria_izquierdo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/echeverria_izquierdo.png
+- alt: gespania
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/gespania.png
+- alt: ld-1
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/ld-1.png
+- alt: lo campino
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/lo%20campino.jpeg
+- alt: Moller&Pérez-Cotapos
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mpc.png
+- alt: emin
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/emin.png
+- alt: guzman_larrain
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/guzman_larrain.png
+- alt: icafal
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/icafal.png
+- alt: imagina
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/imagina.jpg
+- alt: inarco
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/inarco.jpg
+- alt: ingevec
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/ingevec.png
+- alt: ignacio_hurtado
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/ignacio_hurtado.jpg
+- alt: novatec
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/novatec.png
+- alt: precon
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/precon.jpg
+- alt: Puga Mujica
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/PugaMujica.png
+- alt: sacyr
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/sacyr.png
+- alt: socovesa
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/socovesa.png
+- alt: terrafirme
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/terrafirme.jpeg
+- alt: axis
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/axis.png
+- alt: almagro
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/almagro.png
+- alt: Grupo CEC
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/grupoCEC.png
+- alt: Provetec
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/provetec.png
+- alt: Montax
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/montax.png
+- alt: Andamik
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/andamik.png
+- alt: GFS
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/GFS.png
+- alt: HÖHE
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/hohe.png
+- alt: RMD
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/RMD.png
+- alt: Andina Montajes
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/andinamontajes.jpg
+- alt: ld
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/ld.png
+- alt: Teca
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/teca.png
+- alt: Famin
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/famin.jpg
+- alt: Cima
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/cima.jpg
+- alt: EcoTem
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/ecotem.jpg
+- alt: GlobalRent
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/GlobalRent.png
+- alt: Mediterraneo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mediterraneo.png
+- alt: Heko
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/heko.png
+- alt: Conconcreto
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/conconcreto.png
+- alt: Arriveco
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/arriveco.jpg
+- alt: incos
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/incos.png
+- alt: Wörner
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/worner.png
+- alt: atex
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/atex.png
+- alt: Pocuro
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/pocuro.png
+## [11.11.0] text (module_1702607352732)
+- value: Conoce nuestros vínculos y partners
+## [11.11.0] our-partners (widget_1702605779609)
+- content: <p><a href="http://www.cchc.cl" rel="noopener" target="_blank">Somos socios de la Cámara Chilena de la Construcción.</a></p>
+- alt: partner_cchc
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_cchc.png
+- href: https://www.cchc.cl
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_LeanBimPlanner
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_LeanBimPlanner.png
+- href: https://www.leanbimplanner.cl/
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_procontech
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_procontech.png
+- href: https://www.linkedin.com/company/procontech-ag
+- content: <p><span style="color: #000000;"><a href="https://www.calidadcloud.com" rel="noopener" target="_blank" style="color: #000000;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">La aplicación de construcción para calidad y productividad</span></a></span></p>
+- alt: partner_CalidadCloud
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_CalidadCloud.png
+- href: https://www.calidadcloud.com/
+- content: <p><span style="color: #000000;"><a href="https://woken.cl/" rel="noopener" target="_blank" style="color: #000000;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Detecta, registra y gestiona riesgos en tiempo real<strong> </strong></span></a></span><span style="color: #000000;"><br></span></p>
+- alt: partner_woken
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_woken.png
+- href: https://woken.cl/
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_aws
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_aws.png
+- href: https://aws.amazon.com/
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_MorrisOpazo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_MorrisOpazo.png
+- href: https://www.morrisopazo.com/
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_GoogleWorkspace
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_GoogleWorkspace.png
+- href: https://workspace.google.com/
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_hubspot
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_hubspot.png
+- href: https://www.hubspot.com/
+## [12.12.0] title-content (dnd_area-module-23)
+- text: Quiero saber más de InQsol
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <a id="contacto" data-hs-anchor="true"></a> <h2>¡Mantente en contacto!</h2> <p>Registra tus datos y te contactaremos para una demostración</p>
+- subtitle: ¿Interesado?
+## [12.12.0] form (widget_1702584292246)
+- form_id: 91177f4a-db21-4196-be32-4dccf36bea6f
+- message: Gracias por enviar el formulario.

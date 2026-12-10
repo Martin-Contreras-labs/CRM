@@ -1,0 +1,97 @@
+## [0.0.0] header (widget_1761339461600)
+- value: Kárdex digital de EPP y herramientas: control de pañol y bodega en obra
+## [1.1.0] title-content (dnd_area-dnd_partial-3-module-2)
+- href: #ac-form
+- text: ¡Quiero más información!
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2 style="font-size: 30px;"><em>Sistema centralizado 100% trazable para la entrega, control y gestión de Herramientas y Elementos de Protección Personal (EPP) en&nbsp; Industrias críticas</em></h2>
+- subtitle: Kárdex de ADAM
+## [1.1.0] spacer (dnd_area-dnd_partial-3-module-3)
+## [2.2.0] rich_text (widget_1761591412283)
+- html: <h2 style="text-align: center;">Con Kárdex sabrás al instante</h2> <p>&nbsp;</p> <p>&nbsp;</p> <ul style="font-size: 20px;"> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><em><span style="background-color: #ffff04;">Quién tiene</span> cada Herramienta y Elemento de Protección Personal (EPP)</em></span></p> </li> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><em><span style="background-color: #ffff04;">Desde hace cuánto </span>tiempo las tiene en su poder y<span style="background-color: #ffff04;"> quién autorizó </span>- Trazabilidad completa</em></span></p> </li> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><em><span style="background-color: #ffff04;">Documento Firmado Digital PDF </span>para cada recepción de Herramientas y/o entrega de EPP</em></span></p> </li> <li> <p style="font-weight: bold; font-size: 20px;"><span style="background-color: #ffffff; color: #999999;"><em><span style="color: #999999; background-color: #ffff04;">Ficha por trabajador con todos los haberes</span> en herramientas a su cargo más historial completo de recepción de EPP</em></span></p> </li> </ul> <p style="text-align: center;">&nbsp;</p> <p style="text-align: center;">&nbsp;</p> <p style="text-align: center; line-height: 1.5;">&nbsp;</p>
+## [4.4.0] video (widget_1762555089385)
+- author_name: INQSOL SpA - Innovación que Soluciona
+- html: <iframe width="113" height="200" src="https://www.youtube.com/embed/tIip2OsXNRk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="KARDEX EPP DE ADAM - inqsol.cl"></iframe>
+- title: KARDEX EPP DE ADAM - inqsol.cl
+- oembed_url: https://www.youtube.com/shorts/tIip2OsXNRk
+## [5.5.0] image (widget_1761591961314)
+- alt: Captura entrega herramientas vía Kárdex de ADAM a trabajador
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/Captura%20de%20pantalla%202024-12-12%20181626.png
+## [6.6.0] rich_text (widget_1761339920826)
+- html: <h3 style="font-size: 24px;"><span style="background-color: #ffff04; color: #999999;"><strong><span style="background-color: #ffff04;">🛠️ El Origen:</span></strong></span></h3> <h3 style="font-size: 24px;"><span style="background-color: #ffff04; color: #999999;"><strong><span style="background-color: #ffff04;"> Un Problema Común en la Industria Pesada</span></strong></span></h3> <p><span style="color: #999999;">Si usted administra un <strong>taller mecánico en una faena minera</strong>, una <strong>bodega en una planta pesquera, bodega de equipos agrícolas</strong>&nbsp;o un <strong>pañol en una gran industria</strong>, conoces el desafío: <span style="background-color: #ffff04;"><span style="font-weight: bold;">la informalidad en el control de activos genera pérdidas constantes</span>.</span></span></p> <p>&nbsp;</p> <p><span style="color: #999999;">Históricamente, la gestión de herramientas (propias y costosas) y la entrega de Elementos de Protección Personal (EPP) se ha basado en <strong>planillas de Excel dispersas</strong>, <strong>papeles engorrosos</strong> y la <strong>confianza informal</strong>. Este caos operativo se traduce en tres grandes dolores:</span></p> <p>&nbsp;</p> <ol style="line-height: 2.5;"> <li aria-level="1"><span style="color: #999999;"><span style="background-color: #ffff04;"><strong>Pérdidas de Patrimonio:</strong></span> La falta de trazabilidad hace imposible saber quién tiene la llave de impacto o el equipo de calibración. Las herramientas simp
+## [6.6.0] header (widget_1761848061053)
+- value: ADAM Kárdex, la Solución Definitiva para el Control de Herramientas y EPP en Industrias Críticas
+## [7.7.0] header (widget_1761847282454)
+- value: 💡 Beneficios Irrefutables: Ahorro, Control y Cuidado
+## [7.7.0] rich_text (widget_1761847384131)
+- html: <h3 style="text-align: center; font-size: 30px;">Implementar ADAM Kárdex en su pañol o bodega genera impactos directos en su rentabilidad y seguridad</h3> <p>&nbsp;</p> <h4><span style="color: #999999;">Beneficios de Implementar Kárdex en cualquier sector:</span></h4> <ul> <li style="line-height: 2;"> <h5><span style="color: #999999;"><strong>Ahorro Económico Inmediato</strong></span></h5> <span style="color: #999999;"><span style="background-color: #ffff04; font-weight: bold;">Reducción de Pérdidas por Extravío</span> -&gt; Al asignar responsabilidad con firma digital, la tasa de pérdida de herramientas cae drásticamente. Menos reposiciones, menos gasto. En Kárdex cada trabajador posee una ficha personal con todos sus haberes de equipos, herramientas y EPP recibidos durante la faena. Empresas clientes han demostrado</span></li> </ul> <p>&nbsp;</p> <ul> <li style="line-height: 2;"> <h5><span style="color: #999999;"><strong>Seguridad Documental</strong></span></h5> <span style="color: #999999;"><span style="background-color: #ffff04; font-weight: bold;">Riesgo Legal Cero</span> -&gt; Toda entrega de EPP está respaldada con un comprobante digital auditable (PDF) con número único, protegiendo a la empresa ante fiscalizaciones y litigios. Estos documentos quedan almacenados en la Nube para ser descargados en caso de accidente y/o fiscalización, con ellos, demostrar ante las entidades fiscalizadoras que se lleva un correcto registro encada entrega de elementos de protección al per
+## [8.8.0] header (widget_1761839011259)
+- value: Nos prefieren
+## [8.8.0] logo_grid (widget_1761848481471)
+- alt: bravo_izquierdo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/bravo_izquierdo.png
+- alt: boetsch
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/boetsch.png
+- alt: lo campino
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/lo%20campino.jpeg
+- alt: PugaMujica
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/PugaMujica.png
+- alt: inarco
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/inarco.jpg
+- alt: imagina
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/imagina.jpg
+- alt: terrafirme
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/terrafirme.jpeg
+- alt: icafal
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/icafal.png
+- alt: echeverria_izquierdo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/echeverria_izquierdo.png
+- alt: copahue
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/copahue.png
+- alt: cosud
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/cosud.png
+- alt: democorp
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/democorp.png
+## [9.9.0] our-partners (dnd_area-module-5)
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_aws
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_aws.png
+- href: https://www.hubspot.com/
+- content: <p>AI is a branch of computer science which is concerned with making machines capable of performing tasks that require human intelligence.</p>
+- alt: partner_cchc
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_cchc.png
+- href: https://www.hubspot.com/
+## [11.11.0] form (widget_1761594408058)
+- form_title: ¡Solicita más información o una reunión para demostración aquí!
+- message: Thanks for submitting the form.
+- form_id: 438b9669-8b91-4387-b0b3-4fa16069482f
+- message: Gracias por enviar el formulario.
+## [12.12.0] title-content (dnd_area-module-10)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2><span style="color: #ffffff;">Datos de Interés</span></h2>
+## [12.12.0] counter (dnd_area-module-11)
+- counter_text: Filas más breves a la hora de retirar Herramientas: Ahorra hasta 30 min/día por trabajador
+- alt: Clock Icon
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/clock-white.svg
+- counter_text: Más de 1500 trabajadores usan Kárdex todos los días para retirar sus EPP o Herramientas
+- alt: Clock Icon
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/users.svg
+- counter_text: Más de 450 proyectos han gestionado sus EPP/Herramientas usando Kárdex
+- alt: Clock Icon
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/presentation-chart-white.svg
+## [999.10.0] inqsol_faq_con_schema (dnd_area-module-12)
+- titulo: Preguntas frecuentes sobre Kárdex
+- respuesta: Kárdex centraliza en tiempo real las entregas y devoluciones de herramientas y EPP, con un comprobante PDF firmado en pantalla por el trabajador y una ficha individual con todo lo que tiene a su cargo.
+- pregunta: ¿Cómo reemplaza Kárdex las planillas Excel en el control de pañol y EPP?
+- respuesta: En el proyecto Parque Arauco de Constructora Echeverría Izquierdo, Kárdex controló más de 3.407 SKU, más de 900 trabajadores, 95 supervisores en terreno y más de 14.000 vales de cargo firmados digitalmente.
+- pregunta: ¿Qué resultados ha tenido Kárdex en obras de construcción?
+- respuesta: Sí. Cada entrega o devolución genera un documento PDF único firmado por el trabajador, que queda guardado en su historial.
+- pregunta: ¿El trabajador firma cada entrega de herramientas o EPP?
+- respuesta: Sí. Desde la app de Kárdex los supervisores ven el inventario disponible en bodega y hacen reservas desde el teléfono.
+- pregunta: ¿Los supervisores pueden reservar herramientas desde terreno?
+- app_nombre: Kárdex Digital de ADAM (EPP y Herramientas)
+- app_descripcion: Software de control de pañol, bodega de obra, herramientas y entrega de EPP con vales de cargo firmados digitalmente en PDF y trazabilidad por trabajador.

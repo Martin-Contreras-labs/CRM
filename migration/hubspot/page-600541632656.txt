@@ -1,0 +1,124 @@
+## [0.0.0] banner-layouts (dnd_area-module-2)
+- current_page: MADA System
+- parent_name: Home
+- href: https://inqsol.cl/en/
+- content: <p style="font-size: 30px; line-height: 1.25;"><span style="color: #eeeeee; font-family: Tahoma, Arial, Helvetica, sans-serif;">MADA</span></p>
+- subtitle: Software Platforms
+- text: Discover More
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-one.png
+- alt: Girl with books
+## [1.1.0] title-content (dnd_area-module-12)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2><span style="color: #a6a6a6;">Manage Your Rental Business</span></h2>
+## [1.1.0] image (widget_1716578879347)
+- alt: MADA logo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada_imagotipo.png
+## [2.2.0] image (module_171052291309712)
+- alt: Infografía circular MADA en inglés
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/Infograf%C3%ADa%20circular%20MADA%20en%20ingl%C3%A9s.png
+## [2.2.0] title-content (module_171052291309714)
+- text: Request a Demo
+- href: https://www.hubspot.com/
+- href: https://www.hubspot.com/
+- content: <p style="font-size: 16px; line-height: 1.25;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">MADA is a web-based system designed specifically <strong>for businesses in the rental industry</strong> that rent equipment, machinery, vehicles, or assets such as formwork and scaffolding.<br><br>MADA <strong>helps improve efficiency</strong> across all pre-accounting processes,<strong> bringing together in a single platform</strong> sales, operations, logistics, and asset management.<br><br><strong>MADA integrates with any ERP system</strong> on the market, streamlining monthly invoicing and collections. </span></p> <p style="font-size: 16px; line-height: 1.25;"><span style="color: #000000; font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">With MADA, <strong>administrative teams save countless hours</strong> and even days of work otherwise spent managing spreadsheets.<br><br>With MADA, <strong>every company</strong> in the rental business<strong> can optimize its workflows</strong> like never before.</span></p>
+## [2.2.0] counter (module_171052291309717)
+- name: Closed Captioning
+- counter_text: Cost Centers
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Dolly
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+- name: Handshake
+- alt: Clock Icon
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/clock.svg
+## [3.3.0] button (module_17123339705915)
+- href: https://www.madainqsol.com/
+- text: MADA Customer Login
+## [3.3.0] image (widget_1712334997954)
+- alt: MADA platform on a desktop computer
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada-pc.png
+## [4.4.0] rich_text (widget_1710525407508)
+- html: <h1 style="font-size: 30px; line-height: 1.5;"><img src="https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/grafica_inqsol_mixta_2.png" width="102" height="120" loading="lazy" alt="grafica_inqsol_mixta_2" style="height: auto; max-width: 100%; width: 102px; float: right; margin-left: 10px; margin-right: 0px;">One Platform for Managing Your Rental Operations</h1> <ul> <li style="line-height: 1.25;">MADA is a web-based system designed specifically <strong>for businesses in the rental industry</strong> that rent equipment, machinery, vehicles, or assets such as formwork and scaffolding.<br><br></li> <li>MADA enables organizations to <strong>improve efficiency across all processes</strong> leading up to accounting by bringing sales, operations, logistics, and asset management together in one platform.<br><br></li> <li>MADA <strong>integrates with any ERP system</strong> on the market, simplifying monthly invoicing and collections. With MADA, administrative teams <strong>save hours—and even days—of work</strong> spent managing spreadsheets.<br><br></li> <li>With MADA, every small or medium-sized rental business <strong>can optimize its workflows</strong> to an unprecedented level.</li> </ul>
+## [5.5.0] rich_text (module_1711992899074)
+- html: <a id="mada_modulos" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">MADA offers the following modules to make your rental business more efficient:</h1>
+## [5.5.0] icon-box (module_17119928990742)
+- content: <h5 style="font-size: 24px;"><span style="color: #999999;"><a href="#mada_cotizaciones" rel="noopener" style="color: #999999;">Quotations</a></span></h5>
+- name: Comments Dollar
+- alt: Quotations
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/rainbow.svg
+- content: <h5 style="font-size: 24px;"><span style="color: #999999;"><a href="#mada_mantenimiento" rel="noopener" style="color: #999999;">Maintenance</a></span></h5>
+- name: Business Time
+- alt: Rainbow Cloud
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/rainbow.svg
+- content: <h5 style="font-size: 24px;"><span style="color: #999999;"><a href="#mada_disponibilidad" rel="noopener" style="color: #999999;">Availability</a></span></h5>
+- name: Calendar Check
+- alt: Rainbow Cloud
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/rainbow.svg
+- content: <h5 style="font-size: 24px;"><span style="color: #999999;"><a href="#mada_qr" rel="noopener" style="color: #999999;">QR</a></span></h5>
+- name: Qrcode
+- alt: Rainbow Cloud
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/rainbow.svg
+- content: <h5 style="font-size: 24px;"><span style="color: #999999;"><a href="#mada_odometro" rel="noopener" style="color: #999999;">Odometer</a></span></h5>
+- name: Stopwatch 20
+- alt: Rainbow Cloud
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/rainbow.svg
+- content: <h5 style="font-size: 24px;"><span style="color: #999999;"><a href="#mada_presupuesto" rel="noopener" style="color: #999999;">Budgeting</a></span></h5>
+- name: File Invoice Dollar
+- alt: Rainbow Cloud
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/icon/rainbow.svg
+## [5.5.0] rich_text (module_17119933713095)
+- html: <div data-id="be49721" data-element_type="widget" data-widget_type="heading.default"> <div><a id="mada_mantenimiento" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><span data-hs-icon-hubl="true" style="display: inline-block; fill: #2CAD69;"><span id="hs_cos_wrapper_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon" ><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" height="30" aria-hidden="true"><g id="Business Time12_layer"><path d="M184 48H328c4.4 0 8 3.6 8 8V96H176V56c0-4.4 3.6-8 8-8zm-56 8V96H64C28.7 96 0 124.7 0 160v96H192 352h8.2c32.3-39.1 81.1-64 135.8-64c5.4 0 10.7 .2 16 .7V160c0-35.3-28.7-64-64-64H384V56c0-30.9-25.1-56-56-56H184c-30.9 0-56 25.1-56 56zM320 352H224c-17.7 0-32-14.3-32-32V288H0V416c0 35.3 28.7 64 64 64H360.2C335.1 449.6 320 410.5 320 368c0-5.4 .2-10.7 .7-16l-.7 0zm320 16a144 144 0 1 0 -288 0 144 144 0 1 0 288 0zM496 288c8.8 0 16 7.2 16 16v48h32c8.8 0 16 7.2 16 16s-7.2 16-16 16H496c-8.8 0-16-7.2-16-16V304c0-8.8 7.2-16 16-16z"/></g></svg></span></span> Maintenance</span></h1> </div> </div> <div data-id="f1bbf2d" data-element_type="widget" data-widget_type="text-editor.default"> <p style="font-size: 14px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif; letter-spacing: 0.1px; background-color: transparent; 
+## [5.5.0] image (module_17119933713097)
+- alt: MADA maintenance module screenshot
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada_mantenimiento.png
+## [5.5.0] rich_text (module_17119936488942)
+- html: <div data-id="be49721" data-element_type="widget" data-widget_type="heading.default"> <div><a id="mada_disponibilidad" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><span data-hs-icon-hubl="true" style="display: inline-block; fill: #2CAD69;"><span id="hs_cos_wrapper_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon" ><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="30" aria-hidden="true"><g id="Calendar Check14_layer"><path d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zM329 305c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-95 95-47-47c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l64 64c9.4 9.4 24.6 9.4 33.9 0L329 305z"/></g></svg></span></span> Availability</span></h1> </div> </div> <div data-id="f1bbf2d" data-element_type="widget" data-widget_type="text-editor.default"> <p style="font-size: 14px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif; letter-spacing: 0.1px; background-color: transparent; font-weight: normal;">This module helps track costs for major or strategic equipment through a detailed log of each asset's history, including maintenanc
+## [5.5.0] image (module_17119936488944)
+- alt: MADA availability module screenshot
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada-disponibilidad.png
+## [5.5.0] rich_text (module_17119944295485)
+- html: <div data-id="be49721" data-element_type="widget" data-widget_type="heading.default"> <div><a id="mada_odometro" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><span data-hs-icon-hubl="true" style="display: inline-block; fill: #2CAD69;"><span id="hs_cos_wrapper_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon" ><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="30" aria-hidden="true"><g id="Stopwatch 2018_layer"><path d="M176 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h16V98.4C92.3 113.8 16 200 16 304c0 114.9 93.1 208 208 208s208-93.1 208-208c0-41.8-12.3-80.7-33.5-113.2l24.1-24.1c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L355.7 143c-28.1-23-62.2-38.8-99.7-44.6V64h16c17.7 0 32-14.3 32-32s-14.3-32-32-32H176zM288 204c28.7 0 52 23.3 52 52v96c0 28.7-23.3 52-52 52s-52-23.3-52-52V256c0-28.7 23.3-52 52-52zm-12 52v96c0 6.6 5.4 12 12 12s12-5.4 12-12V256c0-6.6-5.4-12-12-12s-12 5.4-12 12zM159.5 244c-5.4 0-10.2 3.5-11.9 8.6l-.6 1.7c-3.5 10.5-14.8 16.1-25.3 12.6s-16.1-14.8-12.6-25.3l.6-1.7c7.2-21.5 27.2-35.9 49.8-35.9c29 0 52.5 23.5 52.5 52.5v2.2c0 13.4-4.9 26.4-13.8 36.4l-39 43.9c-6.2 7-10 15.7-10.9 24.9H192c11 0 20 9 20 20s-9 20-20 20H128c-11 0-20-9-20-20V368.3c0-20.6 7.5-40.4 21.2-55.8l39-43.9c2.4-2.7 3.7-6.2 3.7-9.8v-2.2c0-6.9-5.6-12.5-12.5-12.5z"/></g></svg></span></span>
+## [5.5.0] image (module_17119944295487)
+- alt: MADA odometer module screenshot
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada_odometro.png
+## [5.5.0] rich_text (module_17119944326805)
+- html: <div data-id="be49721" data-element_type="widget" data-widget_type="heading.default"> <div><a id="mada_qr" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><span data-hs-icon-hubl="true" style="display: inline-block; fill: #2CAD69;"><span id="hs_cos_wrapper_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon" ><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="30" aria-hidden="true"><g id="Qrcode16_layer"><path d="M0 80C0 53.5 21.5 32 48 32h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V80zM64 96v64h64V96H64zM0 336c0-26.5 21.5-48 48-48h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V336zm64 16v64h64V352H64zM304 32h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H304c-26.5 0-48-21.5-48-48V80c0-26.5 21.5-48 48-48zm80 64H320v64h64V96zM256 304c0-8.8 7.2-16 16-16h64c8.8 0 16 7.2 16 16s7.2 16 16 16h32c8.8 0 16-7.2 16-16s7.2-16 16-16s16 7.2 16 16v96c0 8.8-7.2 16-16 16H368c-8.8 0-16-7.2-16-16s-7.2-16-16-16s-16 7.2-16 16v64c0 8.8-7.2 16-16 16H272c-8.8 0-16-7.2-16-16V304zM368 480a16 16 0 1 1 0-32 16 16 0 1 1 0 32zm64 0a16 16 0 1 1 0-32 16 16 0 1 1 0 32z"/></g></svg></span></span> QR</span></h1> </div> </div> <div data-id="f1bbf2d" data-element_type="widget" data-widget_type="text-editor.default"> <p style="font-size: 14px; l
+## [5.5.0] image (module_17119944326807)
+- alt: MADA QR code module screenshot
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada_qr.png
+## [5.5.0] image (module_17120025653544)
+- alt: MADA budgeting module screenshot
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada_presupuestos.jpg
+## [5.5.0] rich_text (module_17120025653546)
+- html: <div data-id="be49721" data-element_type="widget" data-widget_type="heading.default"> <div><a id="mada_presupuesto" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><span data-hs-icon-hubl="true" style="display: inline-block; fill: #2CAD69;"><span id="hs_cos_wrapper_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon" ><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" height="30" aria-hidden="true"><g id="File Invoice Dollar20_layer"><path d="M64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V160H256c-17.7 0-32-14.3-32-32V0H64zM256 0V128H384L256 0zM64 80c0-8.8 7.2-16 16-16h64c8.8 0 16 7.2 16 16s-7.2 16-16 16H80c-8.8 0-16-7.2-16-16zm0 64c0-8.8 7.2-16 16-16h64c8.8 0 16 7.2 16 16s-7.2 16-16 16H80c-8.8 0-16-7.2-16-16zm128 72c8.8 0 16 7.2 16 16v17.3c8.5 1.2 16.7 3.1 24.1 5.1c8.5 2.3 13.6 11 11.3 19.6s-11 13.6-19.6 11.3c-11.1-3-22-5.2-32.1-5.3c-8.4-.1-17.4 1.8-23.6 5.5c-5.7 3.4-8.1 7.3-8.1 12.8c0 3.7 1.3 6.5 7.3 10.1c6.9 4.1 16.6 7.1 29.2 10.9l.5 .1 0 0 0 0c11.3 3.4 25.3 7.6 36.3 14.6c12.1 7.6 22.4 19.7 22.7 38.2c.3 19.3-9.6 33.3-22.9 41.6c-7.7 4.8-16.4 7.6-25.1 9.1V440c0 8.8-7.2 16-16 16s-16-7.2-16-16V422.2c-11.2-2.1-21.7-5.7-30.9-8.9l0 0c-2.1-.7-4.2-1.4-6.2-2.1c-8.4-2.8-12.9-11.9-10.1-20.2s11.9-12.9 20.2-10.1c2.5 .8 4.8 1.6 7.1 2.4l0 0 0 0 0 0c13.6 4.
+## [5.5.0] divider (module_1716581016707)
+## [5.5.0] divider (module_1716581089227)
+## [5.5.0] divider (module_1716581099448)
+## [5.5.0] divider (module_1716581116841)
+## [5.5.0] divider (module_1716581129166)
+## [5.5.0] button (widget_1711991877593)
+- href: #mas_info
+- text: I Want More Information!
+## [5.5.0] rich_text (widget_1711992138003)
+- html: <p style="text-align: center;"><a href="/es-cl/webinar_mada" rel="noopener">Watch our full MADA webinar here!</a></p>
+## [5.5.0] rich_text (widget_1711993020699)
+- html: <div data-id="be49721" data-element_type="widget" data-widget_type="heading.default"><a id="mada_cotizaciones" data-hs-anchor="true"></a> <span data-hs-icon-hubl="true" style="display: inline-block; fill: #2CAD69;"><span id="hs_cos_wrapper_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon" ><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" height="30" aria-hidden="true"><g id="Comments Dollar10_layer"><path d="M416 176c0 97.2-93.1 176-208 176c-38.2 0-73.9-8.7-104.7-23.9c-7.5 4-16 7.9-25.2 11.4C59.8 346.4 37.8 352 16 352c-6.9 0-13.1-4.5-15.2-11.1s.2-13.8 5.8-17.9l0 0 0 0 .2-.2c.2-.2 .6-.4 1.1-.8c1-.8 2.5-2 4.3-3.7c3.6-3.3 8.5-8.1 13.3-14.3c5.5-7 10.7-15.4 14.2-24.7C14.7 250.3 0 214.6 0 176C0 78.8 93.1 0 208 0S416 78.8 416 176zM231.5 383C348.9 372.9 448 288.3 448 176c0-5.2-.2-10.4-.6-15.5C555.1 167.1 640 243.2 640 336c0 38.6-14.7 74.3-39.6 103.4c3.5 9.4 8.7 17.7 14.2 24.7c4.8 6.2 9.7 11 13.3 14.3c1.8 1.6 3.3 2.9 4.3 3.7c.5 .4 .9 .7 1.1 .8l.2 .2 0 0 0 0c5.6 4.1 7.9 11.3 5.8 17.9c-2.1 6.6-8.3 11.1-15.2 11.1c-21.8 0-43.8-5.6-62.1-12.5c-9.2-3.5-17.8-7.4-25.2-11.4C505.9 503.3 470.2 512 432 512c-95.6 0-176.2-54.6-200.5-129zM228 72c0-11-9-20-20-20s-20 9-20 20V86c-7.6 1.7-15.2 4.4-22.2 8.5c-13.9 8.3-25.9 22.8-25.8 43.9c.1 20.3 12 33.1 24.7 40.7c11 6.6 24.7 10.8 35.6 14l1.7 .5c12.6 3.8 21.8 6.8 28 10.7c5.1 3.2 5.8 5.4 5.9 8.2c.1 5-1.8 8-5.9 10.5c-5 3.1-12.9 5-21.4 4.7c-11.1-
+## [5.5.0] image (widget_1711993206840)
+- alt: MADA quotations module screenshot
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/mada_cotizaciones.jpg
+## [5.5.0] divider (widget_1711994093792)
+## [5.5.0] video (widget_1793129858387)
+- embed_html: <video controls playsinline preload="metadata" style="width: 100%; max-width: 900px; height: auto; border-radius: 12px;" > <source src="https://inqsol-public.s3.us-east-2.amazonaws.com/mada/promocional_en.mp4" type="video/mp4" > Tu navegador no admite videos HTML5. </video>
+- oembed_url: https://doc-mada.s3.us-east-2.amazonaws.com/manuales/2_Acceso_al_sistema.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVBKNTWFU2D6J3K4Y%2F20261027%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20261027T193630Z&X-Amz-Expires=7200&X-Amz-SignedHeaders=host&X-Amz-Signature=a75b91261fcbdac0f5632906aaebd199a19ccca1c80c82da544350f92fd7a6d3
+## [6.6.0] form (widget_1710525285666)
+- form_title: Request More Information Here!
+- message: Thanks for submitting the form.
+- form_id: 6ca2a103-aa0c-4a86-b1a6-3312b1dc8baf
+- message: <p><strong><span>Thank You for Reaching Out!</span></strong></p> <p><span>We've received your request. Our team will contact you shortly to discuss how INQSOL can help your business.</span></p>

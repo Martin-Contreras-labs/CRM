@@ -1,0 +1,5 @@
+{"note":"modules offset 50 (Kardex ES), transcribed","modules":{
+"widget_1794941991144":{"modulePath":"@hubspot/video","rowIndex":1,"parentCellName":"cell_17949419914912","value":{"embed_field":{"oembed_url":"https://youtu.be/gzT6JsWCtE8","title":"8 Kardex 9 Cargos e historial"}}},
+"widget_1794942166378":{"modulePath":"@marketplace/MakeWebBetter/Academia/modules/image","rowIndex":2,"parentCellName":"cell_1794942166592","value":{"image":{"alt":"Captura de pantalla 2025-10-24 163313","src":"https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/Captura%20de%20pantalla%202025-10-24%20163313.png","width":1140,"height":861}}},
+"widget_1794942210762":{"modulePath":"@hubspot/rich_text","rowIndex":3,"parentCellName":"cell_17949422110012","value":{"html":"<h2 style=\"text-align: center;\"><em>\"Si eres profesional de seguridad con el acceso web de Kárdex, desde tu teléfono, podrás realizar reservas autorizadas para retiro en bodega de EPPs sin uso de radios ni paseos innecesarios en tu industria\"</em></h2>"}}
+}}

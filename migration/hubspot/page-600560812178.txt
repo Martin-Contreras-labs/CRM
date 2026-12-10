@@ -1,0 +1,111 @@
+## [0.0.0] banner-layouts (module_17068171058545)
+- current_page: Webinar MADA
+- parent_name: Inicio
+- href: https://www.hubspot.com/
+- parent_name: Recursos
+- content: <p style="font-size: 30px; line-height: 1.25;"><span style="color: #eeeeee; font-family: Tahoma, Arial, Helvetica, sans-serif;">Webinar MADA</span></p>
+- text: Discover More
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-one.png
+- alt: Girl with books
+## [1.1.0] rich_text (module_1706653840218)
+- html: <a id="mada02" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 2 de 13 - Compras</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;"><span>Revisión de menú Tablas, Bodegas y Compras para cuadratura de Inventarios. Reportes correspondientes</span>.</span></h3>
+## [1.1.0] rich_text (module_17066624919724)
+- html: <a id="mada03" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 3 de 13 - Bajas</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Realizar revisión de menú Bajas y revisión de reportes de Inventarios, existencias y trazabilidad.</span></h3>
+## [1.1.0] rich_text (module_1706662798756)
+- html: <a id="mada04" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 4 de 13 - Cotizar</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Realizar revisión completa de Menú Cotizar. Desde hacer cotización, hacer Orden de Trabajo (OT) y realizar Despacho. Incluye modificaciones a cotizaciones.</span></h3>
+## [1.1.0] rich_text (module_1706663117347)
+- html: <a id="mada05" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 5 de 13 - Planes de Mantenimiento</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Realizar revisión completa del Menú Planes: Planes de mantenimiento; Hojas de Vida; Reportes KPI.</span><span></span></h3>
+## [1.1.0] rich_text (module_17068141351864)
+- html: <a id="mada06" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 6 de 13 - Disponibilidad</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Saber cuánto tiempo estarán ocupados los activos como máquinas u otros y cuándo serán devueltas para volver a ser alquiladas.</span><span></span></h3>
+## [1.1.0] rich_text (module_17068294256235)
+- html: <a id="mada07" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 7 de 13 - Evaluación de Devoluciones</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Cómo estandarizar criterios de reparaciones, limpieza y daños del material recibido en devolución, para reporte de cobro a clientes.</span></h3>
+## [1.1.0] video-popup (module_1706829425624)
+- name: play
+- alt: WebinarMADA07-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA07-13.jpg
+- video_link: https://youtu.be/AutMUStAqYM
+## [1.1.0] video-popup (module_17068294285767)
+- name: play
+- alt: WebinarMADA06-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA06-13.jpg
+- video_link: https://youtu.be/CQa_Hb4KNGw
+## [1.1.0] video-popup (module_17068294304597)
+- name: play
+- alt: WebinarMADA05-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA05-13.jpg
+- video_link: https://youtu.be/zSp022p_G18
+## [1.1.0] video-popup (module_17068294320337)
+- name: play
+- alt: WebinarMADA04-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA04-13.jpg
+- video_link: https://youtu.be/11S3DbFe86w
+## [1.1.0] video-popup (module_17068294338607)
+- name: play
+- alt: WebinarMADA03-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA03-13.jpg
+- video_link: https://youtu.be/PIyDUQNlJ2M
+## [1.1.0] video-popup (module_17068294351707)
+- name: play
+- alt: WebinarMADA02-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA02-13.jpg
+- video_link: https://youtu.be/nJhv2Gp3U3w
+## [1.1.0] rich_text (widget_1706653690689)
+- html: <a id="mada01" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 1 de 13 - Movimientos</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Revisión de Guías de despacho, Movimientos e Inventarios y Devoluciones.</span></h3>
+## [1.1.0] video-popup (widget_1706817679811)
+- name: play
+- alt: WebinarMADA01-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA01-13.jpg
+- video_link: https://youtu.be/74R1kYSbw40
+## [2.2.0] rich_text (module_171036089698513)
+- html: <a id="mada08" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 8 de 13 - Reportes Gráficos</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Reporte Ejecutivo MADA; Reporte Gerencial MADA; Movimientos; Inventarios; Trazabilidad.</span></h3>
+## [2.2.0] video-popup (module_1710360896986)
+- name: play
+- alt: Webinar MADA 08-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA08-13.jpg
+- video_link: https://youtu.be/bZrkJX8VZz4
+## [2.2.0] rich_text (module_171036089698611)
+- html: <a id="mada10" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 10 de 13 - Facturación y Cobro a Clientes</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Realizar revisión de Estados de Pago y Facturas. Ajustes a Estados de Pago. Bodegas Vigentes y No Vigentes.</span></h3>
+## [2.2.0] video-popup (module_171036089698613)
+- name: play
+- alt: Webinar MADA 10-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA10-13.jpg
+- video_link: https://youtu.be/DhJ6957ofgg
+## [2.2.0] rich_text (module_17103608969865)
+- html: <a id="mada09" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 9 de 13 - Precios</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;"><span>Cómo establecer los precios para cada cliente, Maestro de Precios y Precios por Bodegas</span>.</span></h3>
+## [2.2.0] video-popup (module_17103608969867)
+- name: play
+- alt: Webinar MADA 09-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA09-13.jpg
+- video_link: https://youtu.be/4J9fYgQQToE
+## [2.2.0] rich_text (module_171036089698710)
+- html: <a id="mada13" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 13 de 13 - Temas Varios</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Administración Agenda Contactos; Menú Tablas (Nº de decimales, usuarios, etc.); Menú Reportes.</span><span></span></h3>
+## [2.2.0] video-popup (module_171036089698712)
+- name: play
+- alt: Webinar MADA 13-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA13-13.jpg
+- video_link: https://youtu.be/XMIQ40JZO_U
+## [2.2.0] rich_text (module_171036089698716)
+- html: <a id="A" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Extracto A - Creación de Equipos y Grupos</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Menú «Tablas» creación de Equipos y Grupos en Sistema MADA. Extracto del Capítulo 2: "Compras".</span><span></span></h3>
+## [2.2.0] video-popup (module_171036089698718)
+- name: play
+- alt: WebinarMADAextractoA
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADAextractoA.jpg
+- video_link: https://youtu.be/NR88UwMWxj0
+## [2.2.0] rich_text (module_171036089698722)
+- html: <a id="B" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Extracto B - Revisión de Inventarios</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Revisión de Inventarios Sistema MADA. Extracto del Capítulo 2: "Compras".</span></h3>
+## [2.2.0] video-popup (module_171036089698724)
+- name: play
+- alt: Webinar MADA extracto B
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADAextractoB.jpg
+- video_link: https://youtu.be/YewC3d5MbEA
+## [2.2.0] rich_text (module_17103608969874)
+- html: <a id="mada12" data-hs-anchor="true"></a> <h1 style="font-size: 30px; line-height: 1.25;">Capítulo 12 de 13 - Presupuestos</h1> <h3 style="font-size: 30px; line-height: 1;"><span style="font-size: 20px; color: #666666;">Cómo estimar ingresos futuros por cliente.</span></h3>
+## [2.2.0] video-popup (module_17103608969876)
+- name: play
+- alt: Webinar MADA 12-13
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/webinars/WebinarMADA12-13.jpg
+- video_link: https://youtu.be/ziENFavcrO8
+## [2.2.0] divider (widget_1710365363015)

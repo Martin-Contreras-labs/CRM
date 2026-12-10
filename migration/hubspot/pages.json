@@ -1,0 +1,23 @@
+[
+ {"id":602071934476,"name":"NOTAVAL (demo)","url":"https://inqsol.cl/notaval","slug":"notaval","lang":"es","title":"NOTAVAL"},
+ {"id":601623717795,"name":"Home Inqsol (Diseño nuevo)","url":"https://inqsol.cl/es-cl/","slug":"es-cl/","lang":"es","title":"InQsol | Control de activos, herramientas y EPP en obra"},
+ {"id":600985873825,"name":"Recursos (clon)","url":"https://inqsol.cl/-temporary-slug-recursos-6870ac77-9068-4e65-8c3a-6fa2688f01aa","slug":null,"lang":"es","title":"Recursos","skip":"clon sin publicar"},
+ {"id":600566591564,"name":"Recursos - Webinar ADAM (Ingles)","url":"https://inqsol.cl/en/es-cl/webinar_adam","slug":"en/es-cl/webinar_adam","lang":"en","title":"ADAM Webinar Series | Inqsol"},
+ {"id":600552449379,"name":"Recursos (Ingles)","url":"https://inqsol.cl/en/recursos","slug":"en/recursos","lang":"en","title":"Resources | Inqsol"},
+ {"id":600560812178,"name":"Recursos - Webinar MADA (Ingles)","url":"https://inqsol.cl/en/es-cl/webinar_mada","slug":"en/es-cl/webinar_mada","lang":"en","title":"Webinar MADA"},
+ {"id":600564070660,"name":"Contacto (Ingles)","url":"https://inqsol.cl/en/contacto","slug":"en/contacto","lang":"en","title":"Contacto"},
+ {"id":600553609752,"name":"Kardex (Ingles)","url":"https://inqsol.cl/en/kardexepp","slug":"en/kardexepp","lang":"en","title":"kardexepp"},
+ {"id":600551794599,"name":"Nosotros (Ingles)","url":"https://inqsol.cl/en/nosotros","slug":"en/nosotros","lang":"en","title":"About Us | Inqsol"},
+ {"id":600541632656,"name":"MADA (Ingles)","url":"https://inqsol.cl/en/mada","slug":"en/mada","lang":"en","title":"MADA"},
+ {"id":600414712202,"name":"ADAM (ingles)","url":"https://inqsol.cl/en/adam","slug":"en/adam","lang":"en","title":"ADAM"},
+ {"id":599653524116,"name":"Home Inqsol (Ingles)","url":"https://inqsol.cl/en/","slug":"en/","lang":"en","title":"Inqsol | Gestión de Activos"},
+ {"id":599658582547,"name":"Home Inqsol","url":"https://inqsol.cl/es-ar/","slug":"es-ar/","lang":"es","title":"Inqsol | Gestión de Activos"},
+ {"id":485663936183,"name":"Kardex","url":"https://inqsol.cl/kardexepp","slug":"kardexepp","lang":"es","title":"Kárdex Digital EPP | Control de Pañol y Herramientas"},
+ {"id":332474846064,"name":"MADA","url":"https://inqsol.cl/es-cl/mada","slug":"es-cl/mada","lang":"es","title":"Sistema MADA | Software Arriendo de Maquinaria y Equipos"},
+ {"id":312447617067,"name":"ADAM","url":"https://inqsol.cl/es-cl/adam","slug":"es-cl/adam","lang":"es","title":"Sistema ADAM | Control de Activos y Moldajes en Obra"},
+ {"id":295777490709,"name":"Nosotros","url":"https://inqsol.cl/es-cl/nosotros","slug":"es-cl/nosotros","lang":"es","title":"Nosotros"},
+ {"id":294996008525,"name":"Recursos - Webinar MADA","url":"https://inqsol.cl/es-cl/webinar_mada","slug":"es-cl/webinar_mada","lang":"es","title":"Webinar MADA"},
+ {"id":294897256091,"name":"Recursos - Webinar ADAM","url":"https://inqsol.cl/es-cl/webinar_adam","slug":"es-cl/webinar_adam","lang":"es","title":"Webinar ADAM"},
+ {"id":283857173603,"name":"Recursos","url":"https://inqsol.cl/recursos","slug":"recursos","lang":"es","title":"Recursos"},
+ {"id":283631973712,"name":"Contacto","url":"https://inqsol.cl/es-cl/contacto","slug":"es-cl/contacto","lang":"es","title":"Contacto"}
+]

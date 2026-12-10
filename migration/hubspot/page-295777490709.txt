@@ -1,0 +1,220 @@
+## [0.0.0] banner-layouts (dnd_area-module-2)
+- current_page: Nosotros
+- parent_name: Inicio
+- href: https://www.hubspot.com/
+- content: <p style="font-size: 30px; line-height: 1.25;"><span style="color: #eeeeee; font-family: Tahoma, Arial, Helvetica, sans-serif;">Quiénes Somos</span></p>
+- subtitle: Acerca de nosotros
+- text: Discover More
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- src: https://f.hubspotusercontent10.net/hubfs/19956213/academia/banner-one.png
+- alt: Girl with books
+## [1.1.0] rich_text (widget_1706838799896)
+- html: <h5><span style="color: #666666;">INQSOL es una empresa especializada en soluciones informáticas para el sector de la construcción, respaldada por la vasta experiencia de sus socios fundadores en este campo.</span><br><br><span style="color: #666666;">Desde 2014, nos hemos dedicado a proporcionar herramientas de gestión, control y administración de activos a empresas constructoras, inmobiliarias y proveedores del sector. Nuestro objetivo es respaldar sus procesos de mejora continua y aumentar significativamente la productividad y eficiencia.</span><br><br><span style="color: #666666;">Nuestros sistemas son plataformas web de última tecnología, diseñadas para ser intuitivas y accesibles para usuarios de todos los niveles educativos.</span></h5>
+## [1.1.0] linked_image (widget_1710855952809)
+- alt: grafica_inqsol_llena
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/grafica_inqsol_llena.png
+## [2.2.0] title-content (widget_1706839132576)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h2><span style="color: #a6a6a6;">Socios fundadores</span></h2>
+- subtitle: Nosotros:
+## [3.3.0] image (module_17068351124054)
+- alt: Jorge Ignacio Prieto
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/JIP_fondo_azul.png
+## [3.3.0] title-content (module_170683511240510)
+- text: Discover More
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h3><span style="color: #666666;">Jorge Ignacio Prieto C.</span></h3>
+- subtitle: Gerente Comercial
+## [3.3.0] spacer (module_170683511240511)
+## [3.3.0] icon-box (module_170683511240512)
+- content: <h5 style="font-size: 16px;">Ingeniero Civil UC</h5>
+- name: User Graduate
+- alt: location
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/location.svg
+- content: <h5 style="font-size: 16px; line-height: 1.25;">12 años en PERI internacional, también trabajó en constructoras e inmobiliarias.</h5>
+- name: Clock Rotate Left
+- alt: birthday-icon
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/birthday-icon.svg
+## [3.3.0] spacer (module_170683511240513)
+## [3.3.0] title-content (module_170683511240514)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <p><span><br>"A través de nuestros sistemas web es más fácil llevar el control de los activos propios y arrendados a terceros, ahorrando mucho tiempo administrativo, generando los estados de pago, la trazabilidad y el inventario de todos estos elementos"</span></p>
+## [4.4.0] image (module_17068372407495)
+- alt: Pedro Barros
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/PBA_fondo_azul.png
+## [4.4.0] title-content (module_170683724074911)
+- text: Discover More
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <h3><span style="color: #666666;">Pedro Barros A.</span></h3>
+- subtitle: Gerente Técnico
+## [4.4.0] spacer (module_170683724074912)
+## [4.4.0] icon-box (module_170683724074913)
+- content: <h5 style="font-size: 16px;">Técnico en Construcción e Ingeniero Informático</h5>
+- name: User Graduate
+- alt: location
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/location.svg
+- content: <h5 style="font-size: 16px; line-height: 1.25;">22 años en Constructora Delta, en donde llegó a ser Controller General.</h5>
+- name: Clock Rotate Left
+- alt: birthday-icon
+- src: //39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/raw_assets/public/@marketplace/MakeWebBetter/Academia/images/icons/birthday-icon.svg
+## [4.4.0] spacer (module_170683724074914)
+## [4.4.0] title-content (module_170683724074915)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <p><br>“Hemos enfocado nuestros esfuerzos en aquellas funciones donde se usan muchas planillas de cálculo y no hay sistemas más avanzados para mejorar la gestión. Buscamos entregar soluciones prácticas en aquellos ámbitos donde hoy día no las hay, para disminuir las cargas de trabajo de las personas y lograr importantes economías”</p>
+## [5.5.0] Timeline_with_Scrolling_Animation (widget_1706843886255)
+- button_text: Let's Talk
+- timeline_content: Primer cliente ADAM
+- button_text: Let's Talk
+- timeline_content: Primer cliente MADA
+- button_text: Let's Talk
+- timeline_content: Primeros clientes en Concepción
+- button_text: Let's Talk
+- timeline_content: Adjudicación fondo CORFO SSAF 1 <p style="line-height: 1;"><span style="font-size: 12px;">Fondo SSAF (subsidio semilla de asignación flexible) de apoyo a emprendimientos innovadores, para el crecimiento de MADA.</span></p>
+- button_text: Let's Talk
+- timeline_content: Primer cliente en Iquique
+- button_text: Let's Talk
+- timeline_content: Primer cliente en Lima, Perú
+- button_text: Let's Talk
+- timeline_content: Adjudicación fondo CORFO PROFO Exportador <p style="line-height: 1;"><span style="font-size: 12px;">Fondo para elaborar un diagnóstico y evaluar la apertura de una oficina comercial en Perú.</span></p>
+- button_text: Let's Talk
+- timeline_content: Primer cliente GÉNOVA <p style="line-height: 1;"><span style="font-size: 12px;">(plataforma de venta inmobiliaria)</span></p>
+- button_text: Let's Talk
+- timeline_content: Adjudicación fondo CORFO PROFO <p style="line-height: 1;"><span style="font-size: 12px;">Nos adjudicamos la segunda fase del fondo, para la apertura comercial en Perú.</span></p>
+- button_text: Let's Talk
+- timeline_content: Primer cliente en España
+- button_text: Let's Talk
+- timeline_content: Migración 100% a Amazon
+- button_text: Let's Talk
+- timeline_content: Primer cliente en Argentina, Brasil, Bolivia, Colombia, México y Paraguay
+- button_text: Let's Talk
+- timeline_content: Jorge Ignacio Prieto es elegido Consejero Nacional de la CChC.
+- button_text: Let's Talk
+- timeline_content: Lanzamiento módulo Kárdex.
+- button_text: Let's Talk
+- timeline_content: ADAM supera las 500 obras atendidas.
+- button_text: Let's Talk
+- timeline_content: Alianza con Calidad Cloud y Woken.
+- button_text: Let's Talk
+- timeline_content: Comienza integración con iConstruye.
+- content: <a id="historia" data-hs-anchor="true"></a> <p style="font-family: Lato, sans-serif; font-style: italic; font-weight: normal; text-decoration: none; color: #425b76; font-size: 24px; line-height: 40px;">Historia</p> <h2><span style="color: #a6a6a6;">Principales Hitos</span></h2>
+## [6.6.0] title-content (module_1710859982124)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <a id="equipo" data-hs-anchor="true"></a> <h2 style="text-align: center;"><span style="color: #a6a6a6;">Nuestro equipo</span><br><br></h2>
+- subtitle: Comprometidos y dedicados:
+## [6.6.0] our-team (widget_1710856439263)
+- designation: Gerente Comercial
+- href: https://www.linkedin.com/in/jorge-ignacio-prieto-cifuentes-15a26b1a/
+- alt: Jorge Ignacio
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/JIP_fondo_azul.png
+- members_name: Jorge Ignacio Prieto
+- name: LinkedIn
+- href: https://www.linkedin.com/in/jorge-ignacio-prieto-cifuentes-15a26b1a/
+- designation: Gerente Técnico
+- href: https://www.linkedin.com/in/pedro-barros-arancibia-833a2638/
+- alt: Pedro
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/PBA_fondo_azul.png
+- members_name: Pedro Barros
+- name: Facebook Square
+- href: https://www.facebook.com/
+- name: Facebook Square
+- href: https://www.facebook.com/
+- name: Facebook Square
+- href: https://www.facebook.com/
+- designation: MADA Product Manager
+- href: https://www.linkedin.com/in/fernanda-zu%C3%B1iga26/
+- alt: fernanda
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/fernanda-1.jpeg
+- members_name: Fernanda Zúñiga
+- name: Facebook Square
+- href: https://www.facebook.com/
+- name: Facebook Square
+- href: https://www.facebook.com/
+- name: Facebook Square
+- href: https://www.facebook.com/
+- designation: Community Manager
+- href: https://www.linkedin.com/in/christopher-paulsen/
+- alt: chris
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/chris.jpg
+- members_name: Christopher Paulsen
+- name: Facebook Square
+- href: https://www.facebook.com/
+- name: Facebook Square
+- href: https://www.facebook.com/
+- name: Facebook Square
+- href: https://www.facebook.com/
+- designation: Asesor Informático
+- href: https://www.linkedin.com/in/tomas-barros/
+- alt: tomas_barros
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/tomas_barros.png
+- members_name: Tomás Barros
+- name: Facebook Square
+- href: https://www.facebook.com/
+## [7.7.0] our-partners (module_17108791693395)
+- content: <p><span style="color: #000000;"><a href="https://www.calidadcloud.com" rel="noopener" target="_blank" style="color: #000000;"><strong><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">La aplicación de construcción para calidad y productividad</span></strong></a></span></p> <p><span style="color: #000000;"><a href="https://www.calidadcloud.com" rel="noopener" target="_blank" id="__hsNewLink" style="color: #000000;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Diseñada específicamente para la obra. Conoce cómo capataces, encargados de calidad, ITO's, ejecutivos de postventa y gerentes, trabajan juntos optimizando sus procesos.</span></a></span></p>
+- alt: partner_CalidadCloud
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_CalidadCloud.png
+- href: https://www.calidadcloud.com/
+- content: <p><span style="color: #000000;"><a href="https://woken.cl/" rel="noopener" target="_blank" style="color: #000000;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;"><strong>Detecta y gestiona riesgos en tiempo real </strong></span></a></span></p> <p><span style="color: #000000;"><a href="https://woken.cl/" rel="noopener" target="_blank" style="color: #000000;"><span style="font-family: 'Trebuchet MS', Geneva, Tahoma, sans-serif;">Woken&nbsp;es un sistema de gestión de información en línea que permite registrar y gestionar riesgos, para así evitar posibles accidentes.</span></a><br><br></span></p>
+- alt: partner_woken
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_woken.png
+- href: https://woken.cl/
+## [7.7.0] title-content (module_1710882424224)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <a id="partners" data-hs-anchor="true"></a> <h2 style="text-align: center;"><span>Conoce a nuestros aliados de negocios:</span><br><br></h2>
+- subtitle: Nuestros partners:
+## [7.7.0] title-content (module_1710888192290)
+- text: Get Started
+- href: https://www.hubspot.com/
+- text: Get Started
+- href: https://www.hubspot.com/
+- content: <a id="partners" data-hs-anchor="true"></a> <h2 style="text-align: center;">&nbsp;</h2> <h2 style="text-align: center;"><span>Y a nuestros aliados estratégicos:</span><br><br></h2>
+## [7.7.0] our-partners (widget_1710879291981)
+- content: <p>La mejor<br>Plataforma CRM</p>
+- alt: partner_hubspot
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_hubspot.png
+- href: https://www.hubspot.com/
+- content: <p>Gmail, Meet, Drive<br>y mucho más</p>
+- alt: partner_GoogleWorkspace
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_GoogleWorkspace.png
+- href: https://workspace.google.com/
+- content: <p>Partner estratégico <br>de Amazon AWS</p>
+- alt: partner_MorrisOpazo
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_MorrisOpazo.png
+- href: https://www.morrisopazo.com/
+- content: <p>Líder mundial en <br><em>cloud computing</em></p>
+- alt: partner_aws
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_aws.png
+- href: https://aws.amazon.com/
+- content: <p>Cámara Chilena<br>de la Construcción</p>
+- alt: partner_cchc
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_cchc.png
+- href: https://www.cchc.cl/
+- content: <p>Metodología y consultoría<br>para obras de construcción&nbsp;</p>
+- alt: partner_LeanBimPlanner
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_LeanBimPlanner.png
+- href: https://www.leanbimplanner.cl/
+- content: <p>Empresas tecnológicas <br>del sector construcción</p>
+- alt: partner_procontech
+- src: https://39672159.fs1.hubspotusercontent-na1.net/hubfs/39672159/partner_procontech.png
+- href: https://www.procontech.cl
