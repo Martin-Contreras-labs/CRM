@@ -1,9 +1,12 @@
-import { HeaderClient } from './Component.client'
-import { getCachedGlobal } from '@/utilities/getGlobals'
 import React from 'react'
 
-export async function Header() {
-  const headerData = await getCachedGlobal('header', 1)()
+import { getCachedGlobal } from '@/utilities/getGlobals'
+import { getRequestLocale } from '@/utilities/requestLocale'
+import { resolveImage } from '@/blocks/shared/resolve'
+import { HeaderClient } from './Component.client'
 
-  return <HeaderClient data={headerData} />
+export async function Header() {
+  const locale = await getRequestLocale()
+  const data = await getCachedGlobal('header', 1, locale)()
+  return <HeaderClient data={data} locale={locale} logo={resolveImage(data?.logo)} />
 }

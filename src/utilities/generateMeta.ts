@@ -21,14 +21,14 @@ const getImageURL = (image?: Media | Config['db']['defaultIDType'] | null) => {
 
 export const generateMeta = async (args: {
   doc: Partial<Page> | Partial<Post> | null
+  locale?: string
 }): Promise<Metadata> => {
-  const { doc } = args
+  const { doc, locale } = args
 
   const ogImage = getImageURL(doc?.meta?.image)
 
-  const title = doc?.meta?.title
-    ? doc?.meta?.title + ' | Payload Website Template'
-    : 'Payload Website Template'
+  const base = doc?.meta?.title || doc?.title
+  const title = base ? (base.includes('INQSOL') || base.includes('Inqsol') ? base : `${base} | INQSOL`) : 'INQSOL'
 
   return {
     description: doc?.meta?.description,
@@ -42,6 +42,7 @@ export const generateMeta = async (args: {
           ]
         : undefined,
       title,
+      locale,
       url: Array.isArray(doc?.slug) ? doc?.slug.join('/') : '/',
     }),
     title,

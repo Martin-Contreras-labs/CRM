@@ -29,7 +29,6 @@ export const Users: CollectionConfig = {
       name: 'role',
       label: 'Rol',
       type: 'select',
-      required: true,
       defaultValue: 'editor',
       saveToJWT: true,
       options: [

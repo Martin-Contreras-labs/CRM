@@ -6,6 +6,9 @@ const collectionPrefixMap: Partial<Record<CollectionSlug, string>> = {
   pages: '',
 }
 
+const homeAware = (collection: string, slug: string) =>
+  collection === 'pages' && slug === 'home' ? '/' : `${collectionPrefixMap[collection as 'pages']}/${encodeURIComponent(slug)}`
+
 type Props = {
   collection: keyof typeof collectionPrefixMap
   slug: string
@@ -17,11 +20,8 @@ export const generatePreviewPath = ({ collection, slug }: Props) => {
     return null
   }
 
-  // Encode to support slugs with special characters
-  const encodedSlug = encodeURIComponent(slug)
-
   const encodedParams = new URLSearchParams({
-    path: `${collectionPrefixMap[collection]}/${encodedSlug}`,
+    path: homeAware(collection, slug),
     previewSecret: process.env.PREVIEW_SECRET || '',
   } satisfies PreviewSearchParams)
 

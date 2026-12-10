@@ -11,5 +11,6 @@ export default defineConfig({
     fileParallelism: false,
     testTimeout: 60000,
     hookTimeout: 120000,
+    server: { deps: { inline: [/@payloadcms\/(ui|richtext-lexical|plugin-form-builder)/] } },
   },
 })
