@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import React, { useEffect, useState } from 'react'
+import React, { useState } from 'react'
 
 import type { Header } from '@/payload-types'
 import type { ResolvedImage } from '@/blocks/shared/resolve'
@@ -36,9 +36,10 @@ const NavLink: React.FC<{ href?: string | null; newTab?: boolean | null; classNa
 }
 
 export const HeaderClient: React.FC<Props> = ({ data, locale, logo }) => {
-  const [open, setOpen] = useState(false)
   const pathname = usePathname()
-  useEffect(() => setOpen(false), [pathname])
+  // the mobile menu remembers the page it was opened on, so it closes by itself after navigating
+  const [openOn, setOpenOn] = useState<string | null>(null)
+  const open = openOn === pathname
 
   const { slug } = parsePath(pathname.split('/').filter(Boolean))
   const items = data?.navItems || []
@@ -62,7 +63,7 @@ export const HeaderClient: React.FC<Props> = ({ data, locale, logo }) => {
           className="rounded p-2 text-inq-ink lg:hidden"
           aria-expanded={open}
           aria-controls="inq-nav"
-          onClick={() => setOpen((v) => !v)}
+          onClick={() => setOpenOn(open ? null : pathname)}
         >
           <span className="sr-only">Menú</span>☰
         </button>
