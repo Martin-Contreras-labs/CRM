@@ -16,7 +16,7 @@ export default async function DomainsPage() {
     <>
       <PageHeader
         title="Dominios"
-        description="Qué dirección abre qué. La plataforma vive en su propio dominio y cada sitio en los suyos."
+        description="Cada dominio y lo que abre: la plataforma o uno de tus sitios."
       />
       <Panel title="Plataforma" className="mb-6">
         <ul className="divide-y divide-line">

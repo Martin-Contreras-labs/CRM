@@ -26,7 +26,7 @@ export default async function Home() {
         <h1 className="text-[1.75rem] leading-tight font-black tracking-tight">
           {greeting()}, {firstName}
         </h1>
-        <p className="mt-1 text-muted">Esto es lo que pasa hoy en tus sitios.</p>
+        <p className="mt-1 text-muted">Tus sitios y los últimos formularios recibidos.</p>
       </header>
 
       <section aria-labelledby="sitios" className="mb-8">
@@ -102,7 +102,7 @@ export default async function Home() {
             </dl>
             <div className="mt-4">
               <ButtonLink href="/crm/contactos" variant="plain">
-                Ver qué viene
+                Ver el plan de Contactos
               </ButtonLink>
             </div>
           </div>

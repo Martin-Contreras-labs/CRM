@@ -30,7 +30,7 @@ export default async function LoginPage() {
           </ul>
         </div>
         <p className="max-w-md text-sm text-mist">
-          Páginas, formularios y envíos hoy. Contactos, empresas y negocios en la siguiente etapa.
+          Hoy administras páginas, formularios y envíos. Contactos, empresas y negocios llegan en la siguiente etapa.
         </p>
       </header>
       <main className="flex items-center justify-center bg-paper px-6 py-16">

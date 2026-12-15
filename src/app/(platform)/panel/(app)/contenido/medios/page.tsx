@@ -13,7 +13,7 @@ export default async function MediaPage() {
       <PageHeader
         title="Imágenes y archivos"
         description="Lo que usan las páginas y artículos de tus sitios."
-        actions={<ButtonLink href="/admin/collections/media/create" external>Subir archivo</ButtonLink>}
+        actions={<ButtonLink href="/admin/collections/media/create">Subir archivo</ButtonLink>}
       />
       <Panel>
         {media.docs.length === 0 ? (

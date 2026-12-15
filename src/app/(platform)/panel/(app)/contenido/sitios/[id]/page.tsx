@@ -47,11 +47,11 @@ export default async function SitePage({ params }: Args) {
         </div>
         <div className="flex gap-2">
           {open && (
-            <ButtonLink href={open} external variant="plain">
+            <ButtonLink href={open} newTab variant="plain">
               Ver sitio
             </ButtonLink>
           )}
-          <ButtonLink href={`/admin/collections/pages/create`} external>
+          <ButtonLink href={`/admin/collections/pages/create`}>
             Nueva página
           </ButtonLink>
         </div>

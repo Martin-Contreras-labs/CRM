@@ -78,9 +78,13 @@ describe('form submissions (database)', () => {
   beforeAll(async () => {
     payload = await getPayload({ config: await config })
     await payload.delete({ collection: 'form-submissions', where: {}, overrideAccess: true })
+    const site =
+      (await payload.find({ collection: 'sites', where: { name: { equals: 'Sitio test' } }, limit: 1 })).docs[0] ??
+      (await payload.create({ collection: 'sites', data: { name: 'Sitio test', status: 'preparing', domains: [{ domain: 'test.localhost' }] } }))
     const form = await payload.create({
       collection: 'forms',
       data: {
+        site: site.id,
         title: 'Contacto test',
         submitButtonLabel: 'Enviar',
         confirmationType: 'message',

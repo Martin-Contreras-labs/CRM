@@ -14,7 +14,7 @@ export default async function UsersPage() {
       <PageHeader
         title="Usuarios"
         description="Quién puede entrar a la plataforma. Los administradores además gestionan usuarios y sitios."
-        actions={<ButtonLink href="/admin/collections/users/create" external>Invitar usuario</ButtonLink>}
+        actions={<ButtonLink href="/admin/collections/users/create">Invitar usuario</ButtonLink>}
       />
       <Panel>
         <Table head={['Nombre', 'Correo', 'Rol', 'Desde', '']}>

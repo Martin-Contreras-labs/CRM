@@ -12,7 +12,7 @@ export default async function SitesPage() {
       <PageHeader
         title="Sitios web"
         description="Cada sitio tiene sus dominios, idiomas, páginas y formularios. Un sitio en preparación solo se ve desde aquí."
-        actions={<ButtonLink href="/admin/collections/sites/create" external>Agregar sitio</ButtonLink>}
+        actions={<ButtonLink href="/admin/collections/sites/create">Agregar sitio</ButtonLink>}
       />
       <div className="grid gap-5 md:grid-cols-2">
         {sites.map((s) => (

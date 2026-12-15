@@ -42,6 +42,16 @@
     outline: 2px solid var(--color-sprout);
     outline-offset: 2px;
   }
+  ::selection {
+    background: var(--color-sprout-wash);
+    color: var(--color-ink);
+  }
+  a {
+    text-underline-offset: 3px;
+  }
+  input {
+    caret-color: var(--color-sprout-deep);
+  }
   .num {
     font-variant-numeric: tabular-nums;
   }

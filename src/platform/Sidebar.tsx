@@ -95,7 +95,7 @@ function NavPanel({ userName, userRole }: Props) {
                 key={group.label}
                 href={group.href}
                 aria-current={active ? 'page' : undefined}
-                className={`flex items-center gap-3 rounded-md px-2.5 py-2 font-bold ${
+                className={`flex min-h-11 items-center gap-3 rounded-md px-2.5 font-bold transition-colors duration-150 pointer-fine:min-h-9 ${
                   active ? 'bg-slate-2 text-white' : 'text-white hover:bg-slate-2'
                 }`}
               >
@@ -119,7 +119,7 @@ function NavPanel({ userName, userRole }: Props) {
                       <Link
                         href={item.href}
                         aria-current={active ? 'page' : undefined}
-                        className={`-ml-px flex items-center justify-between border-l-2 py-1.5 pr-2 pl-4 text-[14px] ${
+                        className={`-ml-px flex min-h-11 items-center justify-between border-l-2 pr-2 pl-4 text-[15px] transition-colors duration-150 pointer-fine:min-h-8 pointer-fine:text-[14px] ${
                           active
                             ? 'border-sprout bg-slate-2 font-bold text-white'
                             : 'border-transparent text-mist hover:text-white'

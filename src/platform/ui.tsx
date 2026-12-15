@@ -1,3 +1,4 @@
+import { ExternalLink } from 'lucide-react'
 import Link from 'next/link'
 import React from 'react'
 
@@ -16,17 +17,31 @@ export function PageHeader(props: { title: string; description?: string; actions
   )
 }
 
-export function ButtonLink(props: { href: string; children: React.ReactNode; variant?: 'primary' | 'plain'; external?: boolean }) {
+/**
+ * Action link styled as a button. Engine screens (/admin, /api) open in the same tab so Back works;
+ * `newTab` is only for leaving the platform (opening a public site), and says so.
+ */
+export function ButtonLink(props: { href: string; children: React.ReactNode; variant?: 'primary' | 'plain'; newTab?: boolean }) {
   const cls =
     props.variant === 'plain'
       ? 'border border-line bg-paper text-ink hover:border-muted'
       : 'bg-sprout-deep text-white hover:bg-sprout-deeper'
-  const className = `inline-flex items-center gap-2 rounded-md px-3.5 py-2 text-sm font-bold transition-colors duration-150 ${cls}`
-  return props.external ? (
-    <a href={props.href} target="_blank" rel="noreferrer" className={className}>
-      {props.children}
-    </a>
-  ) : (
+  const className = `inline-flex min-h-10 items-center gap-2 rounded-md px-3.5 py-2 text-sm font-bold transition-colors duration-150 ${cls}`
+  if (props.newTab)
+    return (
+      <a href={props.href} target="_blank" rel="noreferrer" className={className}>
+        {props.children}
+        <ExternalLink aria-hidden className="size-3.5" />
+        <span className="sr-only">(se abre en otra pestaña)</span>
+      </a>
+    )
+  if (/^\/(admin|api)(\/|$)/.test(props.href))
+    return (
+      <a href={props.href} className={className}>
+        {props.children}
+      </a>
+    )
+  return (
     <Link href={props.href} className={className}>
       {props.children}
     </Link>

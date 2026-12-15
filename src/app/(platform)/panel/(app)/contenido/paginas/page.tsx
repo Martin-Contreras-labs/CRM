@@ -17,8 +17,8 @@ export default async function PagesPage({ searchParams }: Args) {
     <>
       <PageHeader
         title="Páginas"
-        description="Todas las páginas de todos tus sitios, en todos sus idiomas."
-        actions={<ButtonLink href="/admin/collections/pages/create" external>Nueva página</ButtonLink>}
+        description="Las páginas de cada sitio, con sus idiomas y su estado. Al crear una, eliges a qué sitio pertenece."
+        actions={<ButtonLink href="/admin/collections/pages/create">Nueva página</ButtonLink>}
       />
       <div className="mb-4 flex flex-wrap gap-2 text-sm">
         <Filter href="/contenido/paginas" active={!siteId} label="Todos los sitios" />

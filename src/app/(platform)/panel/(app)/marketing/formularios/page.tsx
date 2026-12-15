@@ -13,7 +13,7 @@ export default async function FormsPage() {
       <PageHeader
         title="Formularios"
         description="Los formularios que puedes poner en las páginas. Cada envío guarda desde qué página, idioma y campaña llegó."
-        actions={<ButtonLink href="/admin/collections/forms/create" external>Nuevo formulario</ButtonLink>}
+        actions={<ButtonLink href="/admin/collections/forms/create">Nuevo formulario</ButtonLink>}
       />
       <Panel>
         <Table

@@ -18,7 +18,7 @@ export default async function BlogPage() {
       <PageHeader
         title="Blog"
         description="Artículos publicados en los sitios."
-        actions={<ButtonLink href="/admin/collections/posts/create" external>Nuevo artículo</ButtonLink>}
+        actions={<ButtonLink href="/admin/collections/posts/create">Nuevo artículo</ButtonLink>}
       />
       <Panel>
         <Table

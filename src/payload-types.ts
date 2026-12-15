@@ -306,7 +306,7 @@ export interface FolderInterface {
  */
 export interface Page {
   id: number;
-  site?: (number | null) | Site;
+  site: number | Site;
   /**
    * Una página existe en un idioma solo si tiene título en ese idioma. Cambia de idioma arriba a la derecha.
    */
@@ -671,7 +671,7 @@ export interface FormBlock {
  */
 export interface Form {
   id: number;
-  site?: (number | null) | Site;
+  site: number | Site;
   title: string;
   fields?:
     | (
@@ -837,7 +837,7 @@ export interface Form {
  */
 export interface Post {
   id: number;
-  site?: (number | null) | Site;
+  site: number | Site;
   title: string;
   heroImage?: (number | null) | Media;
   content: {

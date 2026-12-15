@@ -14,7 +14,7 @@ export default async function SubmissionsPage() {
         title="Envíos recibidos"
         description="Todo lo que la gente ha enviado desde los formularios de tus sitios."
         actions={
-          <ButtonLink href="/api/form-submissions/export.csv" external variant="plain">
+          <ButtonLink href="/api/form-submissions/export.csv" variant="plain">
             Descargar CSV
           </ButtonLink>
         }

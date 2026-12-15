@@ -202,7 +202,7 @@ const importPages = async (payload: Payload, plans: PagePlan[], ctx: MapContext)
       const data = {
         title: pageTitle(plan, lang),
         slug: plan.slug,
-        site: siteId,
+        site: siteId as number,
         layout: (await finalize(payload, layout)) as never,
         meta: { title: src.title },
         _status: plan.draft ? ('draft' as const) : ('published' as const),
