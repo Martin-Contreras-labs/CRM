@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Lato', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* INQSOL platform palette */
+  --color-slate: #222a35; /* sidebar, the INQSOL footer colour */
+  --color-slate-2: #2c3542; /* hover / active row on the sidebar */
+  --color-slate-line: #3a4451;
+  --color-mist: #9aa5b1; /* secondary text on slate */
+  --color-canvas: #f2f4f3; /* app background, a faintly green grey */
+  --color-paper: #ffffff;
+  --color-ink: #2d333b;
+  --color-muted: #66707c;
+  --color-line: #e1e5e3;
+  --color-sprout: #2cad69; /* INQSOL green, for fills and marks */
+  --color-sprout-deep: #1d7f4c; /* green text on white, passes AA */
+  --color-sprout-wash: #e6f5ec;
+  --color-amber: #b26b00;
+  --color-amber-wash: #fdf1dc;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-canvas font-sans text-ink;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-sprout);
+    outline-offset: 2px;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

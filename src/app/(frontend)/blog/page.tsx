@@ -7,15 +7,16 @@ import configPromise from '@payload-config'
 import { getPayload } from 'payload'
 import React from 'react'
 import PageClient from './page.client'
+import { getRequestSite, siteWhere } from '@/sites/requestSite'
 
-export const dynamic = 'force-static'
-export const revalidate = 600
 
 export default async function Page() {
   const payload = await getPayload({ config: configPromise })
 
+  const site = await getRequestSite()
   const posts = await payload.find({
     collection: 'posts',
+    where: siteWhere(site),
     depth: 1,
     limit: 12,
     overrideAccess: false,

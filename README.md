@@ -8,7 +8,24 @@ Construida con [Payload CMS](https://payloadcms.com) 3 + Next.js 16 + PostgreSQL
 [documento de diseño de la fase 1](https://claude.ai/artifact/BVVHseR6yKMZoarwfMZsdd) y
 `docs/superpowers/plans/2026-12-10-fase-1-sitio-y-formularios.md`.
 
-## Qué hay en el panel (`/admin`)
+## Cómo está organizada
+
+Es una **plataforma tipo HubSpot** que aloja sitios web, no un sitio en sí:
+
+- **La plataforma** vive en su propio dominio (`crm.inqsol.cl`; en local `http://localhost:3000`). Al entrar pide
+  login y muestra el panel propio: Inicio, CRM (Contactos, Empresas, Negocios, Tareas), Contenido (Sitios web,
+  Páginas, Blog, Imágenes), Marketing (Formularios, Envíos), Reportes y Configuración (Usuarios, Pipelines, Dominios).
+- **Cada sitio web** (INQSOL, ADAM, MADA, NOTAVAL) es un objeto de la plataforma con sus dominios, idiomas, páginas
+  y formularios. La aplicación decide qué mostrar según el dominio de la visita (`src/proxy.ts`): el dominio de la
+  plataforma abre el panel; el dominio de un sitio abre ese sitio con su contenido.
+- En local cada sitio se ve en su dominio `.localhost`, por ejemplo `http://inqsol.localhost:3000`, sin tocar el DNS
+  real (inqsol.cl sigue en HubSpot hasta el traspaso final).
+- Payload queda como motor: base de datos, API y, por ahora, el editor de cada página (`/admin`), al que llevan los
+  botones "Editar" del panel.
+
+Las pantallas del panel están en `src/app/(platform)/panel/` y sus piezas en `src/platform/`.
+
+## Qué hay en el editor (`/admin`)
 
 | Sección | Para qué sirve |
 | --- | --- |
@@ -29,7 +46,7 @@ Requisitos: Node 22, pnpm y PostgreSQL 16.
 ```bash
 cp .env.example .env        # completar DATABASE_URL y PAYLOAD_SECRET como mínimo
 pnpm install
-pnpm dev                    # http://localhost:3000 y http://localhost:3000/admin
+pnpm dev                    # plataforma: http://localhost:3000 · sitio INQSOL: http://inqsol.localhost:3000
 ```
 
 La primera vez que se abre `/admin` pide crear el primer usuario (queda como admin).
@@ -73,7 +90,9 @@ Ver `.env.example`. Resumen:
 
 - `DATABASE_URL`: PostgreSQL (en producción, Amazon RDS de INQSOL).
 - `PAYLOAD_SECRET`: texto largo y aleatorio.
-- `NEXT_PUBLIC_SERVER_URL`: URL pública, por ejemplo `https://inqsol.cl`.
+- `NEXT_PUBLIC_SERVER_URL`: URL pública de la plataforma, por ejemplo `https://crm.inqsol.cl`.
+- `PLATFORM_HOSTS`: dominios que abren el panel, separados por coma (por defecto `localhost,127.0.0.1,crm.inqsol.cl`).
+  Cualquier otro dominio se busca entre los dominios de los sitios.
 - `S3_BUCKET`, `S3_REGION`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY`: si se definen, imágenes y archivos se
   guardan en S3; si no, en disco local.
 - `SMTP_*` y `EMAIL_FROM_*`: si se define `SMTP_HOST`, los formularios envían aviso por correo (sirve Amazon SES,

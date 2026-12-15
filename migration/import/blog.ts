@@ -13,6 +13,7 @@ import path from 'node:path'
 import { convertHTMLToLexical, editorConfigFactory } from '@payloadcms/richtext-lexical'
 import { JSDOM } from 'jsdom'
 import { getPayload } from 'payload'
+import { ensureSite, INQSOL_SITE } from './site'
 
 import config from '@payload-config'
 
@@ -62,6 +63,7 @@ const main = async () => {
   const payload = await getPayload({ config: await config })
   const editorConfig = await editorConfigFactory.default({ config: await config })
   const context = { disableRevalidate: true }
+  const site = await ensureSite(payload, INQSOL_SITE)
 
   for (const info of loadPostList()) {
     const res = await fetch(`https://api.hubapi.com/cms/v3/blogs/posts/${info.id}`, {
@@ -81,6 +83,7 @@ const main = async () => {
     const data = {
       title: info.title,
       slug,
+      site,
       content,
       publishedAt: post.publishDate,
       meta: { title: info.title, description: post.metaDescription || info.metaDescription },

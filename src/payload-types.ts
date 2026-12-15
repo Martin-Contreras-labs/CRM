@@ -67,6 +67,7 @@ export interface Config {
   };
   blocks: {};
   collections: {
+    sites: Site;
     pages: Page;
     posts: Post;
     media: Media;
@@ -89,6 +90,7 @@ export interface Config {
     };
   };
   collectionsSelect: {
+    sites: SitesSelect<false> | SitesSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
@@ -153,87 +155,31 @@ export interface UserAuthOperations {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "pages".
+ * via the `definition` "sites".
  */
-export interface Page {
+export interface Site {
   id: number;
+  name: string;
   /**
-   * Una página existe en un idioma solo si tiene título en ese idioma. Cambia de idioma arriba a la derecha.
+   * En preparación: se ve solo desde la plataforma. Publicado: el dominio ya apunta aquí.
    */
-  title: string;
-  layout?:
-    | (
-        | HeroBlock
-        | SectionBlock
-        | RichTextBlock
-        | HtmlBlock
-        | ImageBlock
-        | VideoBlock
-        | ButtonBlock
-        | StatsBlock
-        | LogoGridBlock
-        | TestimonialsBlock
-        | FaqBlock
-        | CardsBlock
-        | FormBlock
-      )[]
-    | null;
-  meta?: {
-    title?: string | null;
-    /**
-     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
-     */
-    image?: (number | null) | Media;
-    description?: string | null;
-  };
-  publishedAt?: string | null;
-  /**
-   * When enabled, the slug will auto-generate from the title field on save and autosave.
-   */
-  generateSlug?: boolean | null;
-  slug: string;
-  updatedAt: string;
-  createdAt: string;
-  _status?: ('draft' | 'published') | null;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "HeroBlock".
- */
-export interface HeroBlock {
-  eyebrow?: string | null;
-  title: string;
-  text?: string | null;
-  background?: {
-    media?: (number | null) | Media;
-    /**
-     * Se usa solo si no se eligió una imagen de la biblioteca.
-     */
-    url?: string | null;
-    alt?: string | null;
-  };
-  image?: {
-    media?: (number | null) | Media;
-    /**
-     * Se usa solo si no se eligió una imagen de la biblioteca.
-     */
-    url?: string | null;
-    alt?: string | null;
-  };
-  buttons?:
+  status: 'preparing' | 'live' | 'paused';
+  domains?:
     | {
-        label: string;
-        /**
-         * Ruta interna (/adam, /en/contacto, #seccion) o URL completa (https://...).
-         */
-        href: string;
+        domain: string;
+        primary?: boolean | null;
         id?: string | null;
       }[]
     | null;
-  tone?: ('dark' | 'light') | null;
-  id?: string | null;
-  blockName?: string | null;
-  blockType: 'hero';
+  languages?: ('es' | 'en' | 'pt')[] | null;
+  /**
+   * En formato #rrggbb.
+   */
+  brandColor?: string | null;
+  logo?: (number | null) | Media;
+  description?: string | null;
+  updatedAt: string;
+  createdAt: string;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -353,6 +299,91 @@ export interface FolderInterface {
   folderType?: 'media'[] | null;
   updatedAt: string;
   createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pages".
+ */
+export interface Page {
+  id: number;
+  site?: (number | null) | Site;
+  /**
+   * Una página existe en un idioma solo si tiene título en ese idioma. Cambia de idioma arriba a la derecha.
+   */
+  title: string;
+  layout?:
+    | (
+        | HeroBlock
+        | SectionBlock
+        | RichTextBlock
+        | HtmlBlock
+        | ImageBlock
+        | VideoBlock
+        | ButtonBlock
+        | StatsBlock
+        | LogoGridBlock
+        | TestimonialsBlock
+        | FaqBlock
+        | CardsBlock
+        | FormBlock
+      )[]
+    | null;
+  meta?: {
+    title?: string | null;
+    /**
+     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
+     */
+    image?: (number | null) | Media;
+    description?: string | null;
+  };
+  publishedAt?: string | null;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "HeroBlock".
+ */
+export interface HeroBlock {
+  eyebrow?: string | null;
+  title: string;
+  text?: string | null;
+  background?: {
+    media?: (number | null) | Media;
+    /**
+     * Se usa solo si no se eligió una imagen de la biblioteca.
+     */
+    url?: string | null;
+    alt?: string | null;
+  };
+  image?: {
+    media?: (number | null) | Media;
+    /**
+     * Se usa solo si no se eligió una imagen de la biblioteca.
+     */
+    url?: string | null;
+    alt?: string | null;
+  };
+  buttons?:
+    | {
+        label: string;
+        /**
+         * Ruta interna (/adam, /en/contacto, #seccion) o URL completa (https://...).
+         */
+        href: string;
+        id?: string | null;
+      }[]
+    | null;
+  tone?: ('dark' | 'light') | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'hero';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -640,6 +671,7 @@ export interface FormBlock {
  */
 export interface Form {
   id: number;
+  site?: (number | null) | Site;
   title: string;
   fields?:
     | (
@@ -805,6 +837,7 @@ export interface Form {
  */
 export interface Post {
   id: number;
+  site?: (number | null) | Site;
   title: string;
   heroImage?: (number | null) | Media;
   content: {
@@ -1105,6 +1138,10 @@ export interface PayloadLockedDocument {
   id: number;
   document?:
     | ({
+        relationTo: 'sites';
+        value: number | Site;
+      } | null)
+    | ({
         relationTo: 'pages';
         value: number | Page;
       } | null)
@@ -1188,9 +1225,31 @@ export interface PayloadMigration {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "sites_select".
+ */
+export interface SitesSelect<T extends boolean = true> {
+  name?: T;
+  status?: T;
+  domains?:
+    | T
+    | {
+        domain?: T;
+        primary?: T;
+        id?: T;
+      };
+  languages?: T;
+  brandColor?: T;
+  logo?: T;
+  description?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "pages_select".
  */
 export interface PagesSelect<T extends boolean = true> {
+  site?: T;
   title?: T;
   layout?:
     | T
@@ -1478,6 +1537,7 @@ export interface FormBlockSelect<T extends boolean = true> {
  * via the `definition` "posts_select".
  */
 export interface PostsSelect<T extends boolean = true> {
+  site?: T;
   title?: T;
   heroImage?: T;
   content?: T;
@@ -1664,6 +1724,7 @@ export interface RedirectsSelect<T extends boolean = true> {
  * via the `definition` "forms_select".
  */
 export interface FormsSelect<T extends boolean = true> {
+  site?: T;
   title?: T;
   fields?:
     | T

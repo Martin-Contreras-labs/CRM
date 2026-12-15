@@ -12,6 +12,7 @@ import { beforeSyncWithSearch } from '@/search/beforeSync'
 
 import { Page, Post } from '@/payload-types'
 import { getServerSideURL } from '@/utilities/getURL'
+import { siteField } from '@/fields/site'
 import { exportCsvEndpoint, trackingFields, validateSubmissionHook } from '@/forms/submissions'
 
 const generateTitle: GenerateTitle<Post | Page> = ({ doc }) => {
@@ -74,7 +75,7 @@ export const plugins: Plugin[] = [
       labels: { singular: 'Formulario', plural: 'Formularios' },
       admin: { group: 'Formularios' },
       fields: ({ defaultFields }) => {
-        return defaultFields.map((field) => {
+        const fields = defaultFields.map((field) => {
           if ('name' in field && field.name === 'confirmationMessage') {
             return {
               ...field,
@@ -91,6 +92,7 @@ export const plugins: Plugin[] = [
           }
           return field
         })
+        return [siteField, ...fields]
       },
     },
   }),

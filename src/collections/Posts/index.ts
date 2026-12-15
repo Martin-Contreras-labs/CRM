@@ -1,4 +1,5 @@
 import type { CollectionConfig } from 'payload'
+import { siteField } from '../../fields/site'
 
 import {
   BlocksFeature,
@@ -66,6 +67,7 @@ export const Posts: CollectionConfig<'posts'> = {
     useAsTitle: 'title',
   },
   fields: [
+    siteField,
     {
       name: 'title',
       type: 'text',

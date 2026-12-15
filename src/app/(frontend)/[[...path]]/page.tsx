@@ -9,32 +9,11 @@ import React, { cache } from 'react'
 import { RenderBlocks } from '@/blocks/RenderBlocks'
 import { generateMeta } from '@/utilities/generateMeta'
 import { LivePreviewListener } from '@/components/LivePreviewListener'
-import { LOCALES, type Locale, parsePath, pathFor } from '@/utilities/locale'
+import { type Locale, parsePath } from '@/utilities/locale'
+import { getRequestSite, siteWhere } from '@/sites/requestSite'
 
 type Args = {
   params: Promise<{ path?: string[] }>
-}
-
-export async function generateStaticParams() {
-  const payload = await getPayload({ config: configPromise })
-  const params: { path: string[] }[] = []
-  for (const locale of LOCALES) {
-    const pages = await payload.find({
-      collection: 'pages',
-      draft: false,
-      locale,
-      limit: 1000,
-      overrideAccess: false,
-      pagination: false,
-      select: { slug: true, title: true },
-    })
-    for (const doc of pages.docs) {
-      if (!doc.title) continue
-      const path = pathFor(doc.slug, locale).split('/').filter(Boolean)
-      params.push({ path })
-    }
-  }
-  return params
 }
 
 export default async function Page({ params: paramsPromise }: Args) {
@@ -70,6 +49,7 @@ export async function generateMetadata({ params: paramsPromise }: Args): Promise
 const queryPage = cache(async ({ slug, locale }: { slug: string; locale: Locale }) => {
   const { isEnabled: draft } = await draftMode()
   const payload = await getPayload({ config: configPromise })
+  const site = await getRequestSite()
   const result = await payload.find({
     collection: 'pages',
     draft,
@@ -78,7 +58,7 @@ const queryPage = cache(async ({ slug, locale }: { slug: string; locale: Locale 
     limit: 1,
     pagination: false,
     overrideAccess: draft,
-    where: { slug: { equals: slug } },
+    where: { and: [{ slug: { equals: slug } }, siteWhere(site)] },
   })
   const doc = result.docs?.[0]
   return doc && doc.title ? doc : null

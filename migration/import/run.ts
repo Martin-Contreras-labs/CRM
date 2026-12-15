@@ -13,6 +13,7 @@ import { convertHTMLToLexical, editorConfigFactory } from '@payloadcms/richtext-
 import { richEditor } from '@/blocks/inqsol/configs'
 import { JSDOM } from 'jsdom'
 import { getPayload, type Payload } from 'payload'
+import { ensureSite, FUTURE_SITES, INQSOL_SITE } from './site'
 
 import config from '@payload-config'
 
@@ -79,6 +80,9 @@ const paragraph = (text: string) => ({
   },
 })
 
+/** Site that receives everything imported from HubSpot. */
+let siteId: number | undefined
+
 const importForms = async (payload: Payload, forms: HsForm[]) => {
   const ids = new Map<string, number | string>()
   for (const f of forms) {
@@ -97,6 +101,7 @@ const importForms = async (payload: Payload, forms: HsForm[]) => {
         },
       ],
     }
+    Object.assign(data, { site: siteId })
     if (DRY) {
       ids.set(f.guid, `dry-${f.guid}`)
       continue
@@ -197,6 +202,7 @@ const importPages = async (payload: Payload, plans: PagePlan[], ctx: MapContext)
       const data = {
         title: pageTitle(plan, lang),
         slug: plan.slug,
+        site: siteId,
         layout: (await finalize(payload, layout)) as never,
         meta: { title: src.title },
         _status: plan.draft ? ('draft' as const) : ('published' as const),
@@ -290,6 +296,10 @@ const importRedirects = async (payload: Payload, redirects: { from: string; to: 
 
 const main = async () => {
   const payload = await getPayload({ config: await config })
+  if (!DRY) {
+    siteId = await ensureSite(payload, INQSOL_SITE)
+    for (const seed of FUTURE_SITES) await ensureSite(payload, seed)
+  }
   const plans = planPages(loadPageList())
   const pathMap = buildPathMap(plans)
   const formIds = await importForms(payload, loadForms())
@@ -300,6 +310,10 @@ const main = async () => {
   }
   log(`Páginas (${plans.length}):`)
   await importPages(payload, plans, ctx)
+  if (!DRY) {
+    // drafts only save to their version, so attach any page left without a site directly
+    await payload.update({ collection: 'pages', where: { site: { exists: false } }, data: { site: siteId }, context: NO_REVALIDATE })
+  }
   await importGlobals(payload)
   await importRedirects(payload, buildRedirects(plans))
   const unique = [...new Set(warnings)]

@@ -5,6 +5,7 @@ const eslintConfig = [
   ...nextVitals,
   ...nextTs,
   {
+    files: ['**/*.{js,jsx,ts,tsx}'],
     rules: {
       // template files (Card, Theme) predate these React Compiler rules; they work, so warn only
       'react-hooks/set-state-in-effect': 'warn',
