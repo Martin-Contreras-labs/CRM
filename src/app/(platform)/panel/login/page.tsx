@@ -1,29 +1,39 @@
 import type { Metadata } from 'next'
 import { redirect } from 'next/navigation'
 
-import { getPlatformUser } from '@/platform/auth'
+import { getPayloadClient, getPlatformUser } from '@/platform/auth'
+import { primaryDomain, STATUS_LABEL } from '@/platform/sites'
+import { Wordmark } from '@/platform/Wordmark'
 import { LoginForm } from './LoginForm'
 
 export const metadata: Metadata = { title: 'Iniciar sesión' }
 
 export default async function LoginPage() {
   if (await getPlatformUser()) redirect('/')
+  const payload = await getPayloadClient()
+  const sites = await payload.find({ collection: 'sites', depth: 0, pagination: false, sort: 'createdAt' })
+
   return (
-    <main className="grid min-h-screen lg:grid-cols-[1fr_minmax(420px,40%)]">
-      <section className="relative hidden overflow-hidden bg-slate p-14 text-white lg:flex lg:flex-col lg:justify-between">
+    <div className="grid min-h-screen lg:grid-cols-[1fr_minmax(420px,40%)]">
+      <header className="hidden flex-col justify-between bg-slate p-14 text-white lg:flex">
         <Wordmark />
-        <div className="max-w-md">
-          <p className="text-[2.6rem] leading-[1.1] font-black tracking-tight">
-            Tus sitios, formularios y clientes en un solo lugar.
-          </p>
-          <p className="mt-5 text-lg text-mist">
-            La plataforma de INQSOL para publicar inqsol.cl y los sitios de ADAM, MADA y NOTAVAL, y
-            seguir cada contacto que llega desde ellos.
-          </p>
+        <div>
+          <p className="max-w-md text-lg text-mist">Los sitios que administras desde aquí:</p>
+          {/* the hosted domains are the platform's real content, so they are the dominant element */}
+          <ul className="mt-6 space-y-3">
+            {sites.docs.map((s) => (
+              <li key={s.id} className="flex flex-wrap items-baseline gap-x-4">
+                <span className="text-[2.25rem] leading-tight font-black tracking-tight">{primaryDomain(s)}</span>
+                <span className="text-sm text-mist">{STATUS_LABEL[s.status]}</span>
+              </li>
+            ))}
+          </ul>
         </div>
-        <SiteRoster />
-      </section>
-      <section className="flex items-center justify-center bg-paper px-6 py-16">
+        <p className="max-w-md text-sm text-mist">
+          Páginas, formularios y envíos hoy. Contactos, empresas y negocios en la siguiente etapa.
+        </p>
+      </header>
+      <main className="flex items-center justify-center bg-paper px-6 py-16">
         <div className="w-full max-w-sm">
           <div className="mb-10 lg:hidden">
             <Wordmark dark />
@@ -32,35 +42,7 @@ export default async function LoginPage() {
           <p className="mt-1 text-muted">Entra con tu correo de INQSOL.</p>
           <LoginForm />
         </div>
-      </section>
-    </main>
-  )
-}
-
-function Wordmark({ dark = false }: { dark?: boolean }) {
-  return (
-    <div className="flex items-center gap-2.5">
-      <span className="grid size-8 place-items-center rounded-md bg-sprout text-sm font-black text-white">
-        IQ
-      </span>
-      <span className={`text-lg font-black ${dark ? 'text-ink' : 'text-white'}`}>
-        INQSOL <span className="font-normal opacity-70">CRM</span>
-      </span>
+      </main>
     </div>
-  )
-}
-
-/** The hosted domains, set like a list of addresses: what the platform actually runs. */
-function SiteRoster() {
-  const sites = ['inqsol.cl', 'adamchile.com', 'madainqsol.com', 'notaval.com']
-  return (
-    <ul className="space-y-2 text-sm text-mist">
-      {sites.map((d, i) => (
-        <li key={d} className="flex items-center gap-3">
-          <span className={`size-2 rounded-full ${i === 0 ? 'bg-sprout' : 'bg-slate-line'}`} />
-          {d}
-        </li>
-      ))}
-    </ul>
   )
 }

@@ -28,17 +28,17 @@ export function LoginForm() {
 
   return (
     <form onSubmit={onSubmit} className="mt-8 space-y-5">
-      <Field label="Correo" name="email" type="email" autoComplete="username" />
-      <Field label="Contraseña" name="password" type="password" autoComplete="current-password" />
+      <Field label="Correo" name="email" type="email" autoComplete="username" invalid={Boolean(error)} />
+      <Field label="Contraseña" name="password" type="password" autoComplete="current-password" invalid={Boolean(error)} />
       {error && (
-        <p role="alert" className="rounded-md bg-amber-wash px-3 py-2 text-sm text-amber">
+        <p id="login-error" role="alert" className="rounded-md bg-amber-wash px-3 py-2 text-sm text-amber">
           {error}
         </p>
       )}
       <button
         type="submit"
         disabled={busy}
-        className="w-full rounded-md bg-sprout px-4 py-2.5 font-bold text-white hover:bg-sprout-deep disabled:opacity-60"
+        className="w-full rounded-md bg-sprout-deep px-4 py-2.5 font-bold text-white transition-colors duration-150 hover:bg-sprout-deeper disabled:opacity-60"
       >
         {busy ? 'Entrando…' : 'Entrar'}
       </button>
@@ -46,7 +46,7 @@ export function LoginForm() {
   )
 }
 
-function Field(props: { label: string; name: string; type: string; autoComplete: string }) {
+function Field(props: { label: string; name: string; type: string; autoComplete: string; invalid: boolean }) {
   return (
     <label className="block">
       <span className="text-sm font-bold">{props.label}</span>
@@ -55,7 +55,9 @@ function Field(props: { label: string; name: string; type: string; autoComplete:
         name={props.name}
         type={props.type}
         autoComplete={props.autoComplete}
-        className="mt-1.5 block w-full rounded-md border border-line bg-paper px-3 py-2 outline-none focus:border-sprout"
+        aria-invalid={props.invalid || undefined}
+        aria-describedby={props.invalid ? 'login-error' : undefined}
+        className="mt-1.5 block w-full rounded-md border border-line bg-paper px-3 py-2 outline-none focus:border-sprout-deep aria-invalid:border-amber"
       />
     </label>
   )

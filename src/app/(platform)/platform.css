@@ -10,12 +10,13 @@
   --color-canvas: #f2f4f3; /* app background, a faintly green grey */
   --color-paper: #ffffff;
   --color-ink: #2d333b;
-  --color-muted: #66707c;
+  --color-muted: #5b6470; /* 5.4:1 on canvas, 6.1:1 on paper */
   --color-line: #e1e5e3;
   --color-sprout: #2cad69; /* INQSOL green, for fills and marks */
-  --color-sprout-deep: #1d7f4c; /* green text on white, passes AA */
+  --color-sprout-deep: #17683e; /* buttons, links, green text: 6.8:1 with white */
+  --color-sprout-deeper: #0f5130; /* hover */
   --color-sprout-wash: #e6f5ec;
-  --color-amber: #b26b00;
+  --color-amber: #8a5300; /* 5.7:1 on amber-wash */
   --color-amber-wash: #fdf1dc;
 }
 
@@ -27,6 +28,15 @@
     @apply bg-canvas font-sans text-ink;
     font-size: 15px;
     line-height: 1.5;
+  }
+  button,
+  [role='button'],
+  a,
+  summary {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
   }
   :focus-visible {
     outline: 2px solid var(--color-sprout);

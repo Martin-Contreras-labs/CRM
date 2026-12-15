@@ -37,7 +37,7 @@ const Filter = ({ href, active, label }: { href: string; active: boolean; label:
   <Link
     href={href}
     aria-current={active ? 'true' : undefined}
-    className={`rounded-full border px-3 py-1 font-bold ${active ? 'border-ink bg-ink text-white' : 'border-line bg-paper hover:border-muted'}`}
+    className={`rounded-md border px-3 py-1 font-bold transition-colors duration-150 ${active ? 'border-ink bg-ink text-white' : 'border-line bg-paper hover:border-muted'}`}
   >
     {label}
   </Link>

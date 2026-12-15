@@ -20,8 +20,8 @@ export function ButtonLink(props: { href: string; children: React.ReactNode; var
   const cls =
     props.variant === 'plain'
       ? 'border border-line bg-paper text-ink hover:border-muted'
-      : 'bg-sprout text-white hover:bg-sprout-deep'
-  const className = `inline-flex items-center gap-2 rounded-md px-3.5 py-2 text-sm font-bold ${cls}`
+      : 'bg-sprout-deep text-white hover:bg-sprout-deeper'
+  const className = `inline-flex items-center gap-2 rounded-md px-3.5 py-2 text-sm font-bold transition-colors duration-150 ${cls}`
   return props.external ? (
     <a href={props.href} target="_blank" rel="noreferrer" className={className}>
       {props.children}
@@ -116,7 +116,7 @@ export function SiteWindow(props: {
   return (
     <Link
       href={props.href}
-      className="group block overflow-hidden rounded-lg border border-line bg-paper transition-colors hover:border-sprout"
+      className="group block overflow-hidden rounded-lg border border-line bg-paper transition-colors duration-150 hover:border-sprout-deep"
     >
       <div className="flex items-center gap-3 border-b border-line bg-canvas px-3 py-2">
         <span className="flex gap-1" aria-hidden>
@@ -125,7 +125,7 @@ export function SiteWindow(props: {
           <span className="size-2 rounded-full bg-line" />
         </span>
         <span className="flex-1 truncate rounded bg-paper px-2.5 py-0.5 text-[13px] text-muted">
-          <span className="text-muted/70">https://</span>
+          <span>https://</span>
           <span className="font-bold text-ink">{domain}</span>
         </span>
       </div>
